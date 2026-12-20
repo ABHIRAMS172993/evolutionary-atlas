@@ -1,0 +1,3808 @@
+[
+  {
+    "id": "luca",
+    "name": "LUCA",
+    "scientificName": "Last Universal Common Ancestor",
+    "commonName": "Last Universal Common Ancestor",
+    "rank": "Reconstructed Ancestral Population",
+    "nodeType": "ancestral",
+    "lineageGroup": "luca",
+    "description": "The Last Universal Common Ancestor (LUCA) is not a single fossilized organism, but a reconstructed ancestral population inferred from molecular traits shared across all extant cellular life.",
+    "ancestralNote": "Reconstructed population inferred via comparative genomics; not a single individual organism or the first life on Earth.",
+    "parentIds": [],
+    "evolutionarySignificance": "Establishes the universal genetic code, ribosome architecture, ATP synthase, and core metabolic pathways inherited by all living organisms.",
+    "characteristics": [
+      "Universal genetic code (DNA → RNA → protein)",
+      "Membrane-bound chemiosmotic ATP synthesis",
+      "Shared ribosomal RNA and core translation machinery",
+      "L-amino acids and D-sugars stereochemistry"
+    ],
+    "references": [
+      {
+        "title": "The physiology and habitat of the last universal common ancestor",
+        "authors": "Weiss, M. C., Sousa, F. L., Mrnjavac, N., et al.",
+        "year": "2016",
+        "source": "Nature Microbiology",
+        "url": "https://doi.org/10.1038/nmicrobiol.2016.116"
+      },
+      {
+        "title": "The nature of the last universal common ancestor and its impact on the early Earth system",
+        "authors": "Moody, E. R. R., et al.",
+        "year": "2024",
+        "source": "Nature Ecology & Evolution",
+        "url": "https://doi.org/10.1038/s41559-024-02461-1"
+      }
+    ],
+    "childIds": [
+      "bacteria",
+      "archaea",
+      "eukarya"
+    ]
+  },
+  {
+    "id": "bacteria",
+    "name": "Bacteria",
+    "scientificName": "Bacteria",
+    "commonName": "True Bacteria",
+    "rank": "Domain",
+    "nodeType": "domain",
+    "lineageGroup": "bacteria",
+    "description": "One of the primary domains of cellular life, comprising diverse single-celled prokaryotes with peptidoglycan cell walls and ester-linked membrane lipids.",
+    "parentIds": [
+      "luca"
+    ],
+    "evolutionarySignificance": "Originated oxygenic photosynthesis (Cyanobacteria) and gave rise to eukaryotic mitochondria via alphaproteobacterial endosymbiosis.",
+    "characteristics": [
+      "Peptidoglycan cell walls (in most lineages)",
+      "Ester-linked fatty acid membrane lipids",
+      "70S ribosomes with distinct bacterial rRNA"
+    ],
+    "references": [
+      {
+        "title": "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya",
+        "authors": "Woese, C. R., Kandler, O., & Wheelis, M. L.",
+        "year": "1990",
+        "source": "PNAS"
+      }
+    ],
+    "childIds": [
+      "pseudomonadota",
+      "cyanobacteria",
+      "bacillota",
+      "actinomycetota",
+      "bacteroidota",
+      "spirochaetota",
+      "deinococcota"
+    ]
+  },
+  {
+    "id": "archaea",
+    "name": "Archaea",
+    "scientificName": "Archaea",
+    "commonName": "Archaeans",
+    "rank": "Domain",
+    "nodeType": "domain",
+    "lineageGroup": "archaea",
+    "description": "A domain of single-celled prokaryotes with ether-linked isoprenoid membrane lipids and informational machinery closely related to eukaryotes.",
+    "parentIds": [
+      "luca"
+    ],
+    "evolutionarySignificance": "Asgard archaea are the closest known prokaryotic relatives of the eukaryotic host lineage.",
+    "characteristics": [
+      "Ether-linked isoprenoid membrane lipids",
+      "Cell walls lacking peptidoglycan",
+      "Eukaryotic-like transcription and translation machinery"
+    ],
+    "childIds": [
+      "asgardarchaeota",
+      "euryarchaeota",
+      "thermoproteota",
+      "dpann"
+    ],
+    "references": [
+      {
+        "title": "Archaea — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "eukarya",
+    "name": "Eukarya",
+    "scientificName": "Eukarya",
+    "commonName": "Eukaryotes",
+    "rank": "Domain",
+    "nodeType": "domain",
+    "lineageGroup": "eukarya",
+    "description": "Organisms whose cells possess a membrane-bound nucleus and mitochondria. Phylogenomic evidence indicates Eukarya emerged via symbiogenesis between an archaeal host and an alphaproteobacterial endosymbiont.",
+    "ancestralNote": "Represented as a primary branch from LUCA for three-domain exploration, with dashed endosymbiotic links to Asgardarchaeota and Alphaproteobacteria.",
+    "parentIds": [
+      "luca"
+    ],
+    "symbioticParentIds": [
+      "alphaproteobacteria",
+      "asgardarchaeota"
+    ],
+    "evolutionarySignificance": "Eukaryogenesis combined archaeal informational systems with mitochondrial bioenergetics, enabling complex multicellularity.",
+    "characteristics": [
+      "Membrane-bound nucleus housing linear chromosomes",
+      "Mitochondria (or mitochondrion-related organelles)",
+      "Dynamic cytoskeleton and endomembrane system"
+    ],
+    "childIds": [
+      "amoebozoa",
+      "discoba",
+      "sar",
+      "archaeplastida",
+      "opisthokonta"
+    ],
+    "references": [
+      {
+        "title": "Eukarya — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pseudomonadota",
+    "name": "Pseudomonadota",
+    "scientificName": "Pseudomonadota",
+    "commonName": "Proteobacteria",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteria"
+    ],
+    "description": "Major Gram-negative bacterial phylum with diverse metabolisms.",
+    "evolutionarySignificance": "Pseudomonadota represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "alphaproteobacteria",
+      "betaproteobacteria",
+      "gammaproteobacteria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pseudomonadota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "alphaproteobacteria",
+    "name": "Alphaproteobacteria",
+    "scientificName": "Alphaproteobacteria",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "pseudomonadota"
+    ],
+    "description": "Includes nitrogen-fixing symbionts, intracellular bacteria, and the sister lineage to mitochondria.",
+    "evolutionarySignificance": "Alphaproteobacteria represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "rickettsiales",
+      "rhizobiales"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Alphaproteobacteria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "rickettsiales",
+    "name": "Rickettsiales",
+    "scientificName": "Rickettsiales",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "alphaproteobacteria"
+    ],
+    "description": "Obligate intracellular alphaproteobacteria with reduced genomes.",
+    "evolutionarySignificance": "Rickettsiales represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "wolbachia-pipientis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Rickettsiales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "rhizobiales",
+    "name": "Hyphomicrobiales (Rhizobiales)",
+    "scientificName": "Hyphomicrobiales (Rhizobiales)",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "alphaproteobacteria"
+    ],
+    "description": "Includes nitrogen-fixing root-nodule symbionts of legumes.",
+    "evolutionarySignificance": "Hyphomicrobiales (Rhizobiales) represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "rhizobium-leguminosarum"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hyphomicrobiales (Rhizobiales) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "betaproteobacteria",
+    "name": "Betaproteobacteria",
+    "scientificName": "Betaproteobacteria",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "pseudomonadota"
+    ],
+    "description": "Gram-negative bacteria including nitrifiers and mammalian mucosal colonists.",
+    "evolutionarySignificance": "Betaproteobacteria represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "neisseria-meningitidis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Betaproteobacteria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "gammaproteobacteria",
+    "name": "Gammaproteobacteria",
+    "scientificName": "Gammaproteobacteria",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "pseudomonadota"
+    ],
+    "description": "Large class including Enterobacterales, Pseudomonadales, and Vibrionales.",
+    "evolutionarySignificance": "Gammaproteobacteria represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "enterobacterales",
+      "pseudomonadales",
+      "vibrionales"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Gammaproteobacteria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "enterobacterales",
+    "name": "Enterobacterales",
+    "scientificName": "Enterobacterales",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "gammaproteobacteria"
+    ],
+    "description": "Facultatively anaerobic rod-shaped bacteria including E. coli and Salmonella.",
+    "evolutionarySignificance": "Enterobacterales represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "escherichia-coli",
+      "salmonella-enterica"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Enterobacterales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pseudomonadales",
+    "name": "Pseudomonadales",
+    "scientificName": "Pseudomonadales",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "gammaproteobacteria"
+    ],
+    "description": "Metabolically versatile aerobic rods including Pseudomonas.",
+    "evolutionarySignificance": "Pseudomonadales represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "pseudomonas-aeruginosa"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pseudomonadales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "vibrionales",
+    "name": "Vibrionales",
+    "scientificName": "Vibrionales",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "gammaproteobacteria"
+    ],
+    "description": "Curved marine and estuarine bacteria including Vibrio.",
+    "evolutionarySignificance": "Vibrionales represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "vibrio-cholerae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Vibrionales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "cyanobacteria",
+    "name": "Cyanobacteria",
+    "scientificName": "Cyanobacteria",
+    "commonName": "Blue-green algae",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteria"
+    ],
+    "description": "Oxygenic photosynthetic bacteria that drove the Great Oxidation Event and gave rise to plastids.",
+    "evolutionarySignificance": "Cyanobacteria represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "nostocales",
+      "prochlorococcus-marinus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Cyanobacteria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "nostocales",
+    "name": "Nostocales",
+    "scientificName": "Nostocales",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "cyanobacteria"
+    ],
+    "description": "Filamentous cyanobacteria capable of forming heterocysts for nitrogen fixation.",
+    "evolutionarySignificance": "Nostocales represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "nostoc-commune"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Nostocales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bacillota",
+    "name": "Bacillota (Firmicutes)",
+    "scientificName": "Bacillota (Firmicutes)",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteria"
+    ],
+    "description": "Mostly Gram-positive bacteria with low G+C DNA content.",
+    "evolutionarySignificance": "Bacillota (Firmicutes) represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "bacillales",
+      "lactobacillales"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bacillota (Firmicutes) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bacillales",
+    "name": "Bacillales",
+    "scientificName": "Bacillales",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacillota"
+    ],
+    "description": "Endospore-forming and coccoid Gram-positive bacteria.",
+    "evolutionarySignificance": "Bacillales represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "bacillus-subtilis",
+      "staphylococcus-aureus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bacillales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "lactobacillales",
+    "name": "Lactobacillales",
+    "scientificName": "Lactobacillales",
+    "commonName": "Lactic acid bacteria",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacillota"
+    ],
+    "description": "Gram-positive fermentative bacteria producing lactic acid.",
+    "evolutionarySignificance": "Lactobacillales represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "lactobacillus-acidophilus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Lactobacillales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "actinomycetota",
+    "name": "Actinomycetota",
+    "scientificName": "Actinomycetota",
+    "commonName": "Actinobacteria",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteria"
+    ],
+    "description": "High-G+C Gram-positive bacteria including filamentous soil antibiotic producers.",
+    "evolutionarySignificance": "Actinomycetota represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "streptomyces-coelicolor"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Actinomycetota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bacteroidota",
+    "name": "Bacteroidota",
+    "scientificName": "Bacteroidota",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteria"
+    ],
+    "description": "Gram-negative anaerobic rods abundant in vertebrate gut microbiomes and marine environments.",
+    "evolutionarySignificance": "Bacteroidota represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "bacteroides-fragilis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bacteroidota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "spirochaetota",
+    "name": "Spirochaetota",
+    "scientificName": "Spirochaetota",
+    "commonName": "Spirochetes",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteria"
+    ],
+    "description": "Helically coiled bacteria with periplasmic flagella.",
+    "evolutionarySignificance": "Spirochaetota represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "borrelia-burgdorferi"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Spirochaetota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "deinococcota",
+    "name": "Deinococcota",
+    "scientificName": "Deinococcota",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteria"
+    ],
+    "description": "Extremophilic bacteria renowned for radiation and desiccation resistance.",
+    "evolutionarySignificance": "Deinococcota represents a major lineage within Domain Bacteria.",
+    "childIds": [
+      "deinococcus-radiodurans"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Deinococcota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "asgardarchaeota",
+    "name": "Asgardarchaeota",
+    "scientificName": "Asgardarchaeota",
+    "commonName": "Asgard Archaea",
+    "rank": "Phylum / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "archaea"
+    ],
+    "description": "Archaea encoding eukaryotic signature proteins (ESPs) for membrane trafficking and cytoskeleton remodeling.",
+    "evolutionarySignificance": "Asgardarchaeota illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "lokiarchaeia",
+      "heimdallarchaeia"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Asgardarchaeota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "lokiarchaeia",
+    "name": "Lokiarchaeia",
+    "scientificName": "Lokiarchaeia",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "asgardarchaeota"
+    ],
+    "description": "Deep-sea and sediment-dwelling Asgard archaea.",
+    "evolutionarySignificance": "Lokiarchaeia illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "promethearchaeum-syntrophicum"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Lokiarchaeia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "heimdallarchaeia",
+    "name": "Heimdallarchaeia",
+    "scientificName": "Heimdallarchaeia",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "asgardarchaeota"
+    ],
+    "description": "Asgard archaeal lineage closely related to the eukaryotic nuclear host ancestor.",
+    "evolutionarySignificance": "Heimdallarchaeia illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "hodarchaeum-lineage"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Heimdallarchaeia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "euryarchaeota",
+    "name": "Methanobacteriota (Euryarchaeota)",
+    "scientificName": "Methanobacteriota (Euryarchaeota)",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "archaea"
+    ],
+    "description": "Diverse archaea encompassing methanogens, halophiles, and thermophiles.",
+    "evolutionarySignificance": "Methanobacteriota (Euryarchaeota) illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "methanococci",
+      "halobacteria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Methanobacteriota (Euryarchaeota) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "methanococci",
+    "name": "Methanococci",
+    "scientificName": "Methanococci",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "euryarchaeota"
+    ],
+    "description": "Strictly anaerobic methane-producing archaea, often hyperthermophilic.",
+    "evolutionarySignificance": "Methanococci illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "methanocaldococcus-jannaschii"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Methanococci — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "halobacteria",
+    "name": "Halobacteria",
+    "scientificName": "Halobacteria",
+    "commonName": "Haloarchaea",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "euryarchaeota"
+    ],
+    "description": "Extremely halophilic archaea thriving in hypersaline environments.",
+    "evolutionarySignificance": "Halobacteria illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "halobacterium-salinarum"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Halobacteria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "thermoproteota",
+    "name": "Thermoproteota (Crenarchaeota)",
+    "scientificName": "Thermoproteota (Crenarchaeota)",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "archaea"
+    ],
+    "description": "Hyperthermophiles, thermoacidophiles, and ubiquitous marine ammonia-oxidizing archaea.",
+    "evolutionarySignificance": "Thermoproteota (Crenarchaeota) illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "sulfolobales",
+      "nitrososphaeria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Thermoproteota (Crenarchaeota) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "sulfolobales",
+    "name": "Sulfolobales",
+    "scientificName": "Sulfolobales",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "thermoproteota"
+    ],
+    "description": "Thermoacidophilic sulfur-metabolizing archaea.",
+    "evolutionarySignificance": "Sulfolobales illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "sulfolobus-acidocaldarius"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Sulfolobales — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "nitrososphaeria",
+    "name": "Nitrososphaeria (Thaumarchaeota)",
+    "scientificName": "Nitrososphaeria (Thaumarchaeota)",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "thermoproteota"
+    ],
+    "description": "Abundant marine and soil ammonia-oxidizing archaea.",
+    "evolutionarySignificance": "Nitrososphaeria (Thaumarchaeota) illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "nitrosopumilus-maritimus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Nitrososphaeria (Thaumarchaeota) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "dpann",
+    "name": "DPANN Superphylum",
+    "scientificName": "DPANN Superphylum",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "archaea"
+    ],
+    "description": "Ultra-small archaea with reduced genomes often living as ectosymbionts.",
+    "evolutionarySignificance": "DPANN Superphylum illuminates archaeal metabolic diversity and prokaryotic-to-eukaryotic evolutionary transitions.",
+    "childIds": [
+      "nanoarchaeum-equitans"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "DPANN Superphylum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "amoebozoa",
+    "name": "Amoebozoa",
+    "scientificName": "Amoebozoa",
+    "commonName": "Amoebozoans",
+    "rank": "Unranked Clade (Supergroup)",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eukarya"
+    ],
+    "description": "Unicellular and social amoeboid eukaryotes moving via lobose pseudopodia; sister group to Obazoa/Opisthokonta within Amorphea.",
+    "evolutionarySignificance": "Amoebozoa is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "dictyostelium-discoideum",
+      "amoeba-proteus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Amoebozoa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "discoba",
+    "name": "Discoba",
+    "scientificName": "Discoba",
+    "commonName": "Discobans",
+    "rank": "Unranked Clade (Supergroup)",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eukarya"
+    ],
+    "description": "Eukaryotic clade within Excavata including euglenids and kinetoplastids.",
+    "evolutionarySignificance": "Discoba is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "euglena-gracilis",
+      "trypanosoma-brucei"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Discoba — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "sar",
+    "name": "SAR Supergroup",
+    "scientificName": "SAR Supergroup",
+    "commonName": "Stramenopiles, Alveolates, Rhizaria",
+    "rank": "Unranked Clade (Supergroup)",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eukarya"
+    ],
+    "description": "Vast eukaryotic supergroup uniting Stramenopiles, Alveolates, and Rhizaria.",
+    "evolutionarySignificance": "SAR Supergroup is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "stramenopiles",
+      "alveolata",
+      "rhizaria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "SAR Supergroup — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "stramenopiles",
+    "name": "Stramenopiles",
+    "scientificName": "Stramenopiles",
+    "commonName": "Heterokonts",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sar"
+    ],
+    "description": "Eukaryotes typically bearing two unequal flagella, one with tripartite tubular hairs; includes kelps and diatoms.",
+    "evolutionarySignificance": "Stramenopiles is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "phaeophyceae",
+      "bacillariophyta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Stramenopiles — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "phaeophyceae",
+    "name": "Phaeophyceae",
+    "scientificName": "Phaeophyceae",
+    "commonName": "Brown Algae",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "stramenopiles"
+    ],
+    "description": "Multicellular marine algae including giant kelp forests.",
+    "evolutionarySignificance": "Phaeophyceae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "macrocystis-pyrifera"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Phaeophyceae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bacillariophyta",
+    "name": "Bacillariophyta",
+    "scientificName": "Bacillariophyta",
+    "commonName": "Diatoms",
+    "rank": "Phylum / Clade",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "stramenopiles"
+    ],
+    "description": "Unicellular microalgae encased in intricate silica cell walls (frustules).",
+    "evolutionarySignificance": "Bacillariophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "thalassiosira-pseudonana"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bacillariophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "alveolata",
+    "name": "Alveolata",
+    "scientificName": "Alveolata",
+    "commonName": "Alveolates",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sar"
+    ],
+    "description": "Eukaryotes characterized by cortical alveoli beneath the plasma membrane.",
+    "evolutionarySignificance": "Alveolata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ciliophora",
+      "apicomplexa",
+      "dinoflagellata"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Alveolata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ciliophora",
+    "name": "Ciliophora",
+    "scientificName": "Ciliophora",
+    "commonName": "Ciliates",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "alveolata"
+    ],
+    "description": "Unicellular protists with coordinated cilia and nuclear dimorphism.",
+    "evolutionarySignificance": "Ciliophora is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "paramecium-caudatum"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ciliophora — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "apicomplexa",
+    "name": "Apicomplexa",
+    "scientificName": "Apicomplexa",
+    "commonName": "Apicomplexans",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "alveolata"
+    ],
+    "description": "Parasitic alveolates possessing an apical complex and relict plastid (apicoplast).",
+    "evolutionarySignificance": "Apicomplexa is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "plasmodium-falciparum"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Apicomplexa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "dinoflagellata",
+    "name": "Dinoflagellata",
+    "scientificName": "Dinoflagellata",
+    "commonName": "Dinoflagellates",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "alveolata"
+    ],
+    "description": "Marine and freshwater flagellates including coral-symbiotic zooxanthellae.",
+    "evolutionarySignificance": "Dinoflagellata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "symbiodinium-microadriaticum"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Dinoflagellata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "rhizaria",
+    "name": "Rhizaria",
+    "scientificName": "Rhizaria",
+    "commonName": "Rhizarians",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sar"
+    ],
+    "description": "Mostly unicellular amoeboid eukaryotes with fine filose or reticulose pseudopodia.",
+    "evolutionarySignificance": "Rhizaria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "foraminifera"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Rhizaria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "foraminifera",
+    "name": "Foraminifera",
+    "scientificName": "Foraminifera",
+    "commonName": "Forams",
+    "rank": "Phylum / Clade",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "rhizaria"
+    ],
+    "description": "Marine rhizarians secreting chambered calcareous or agglutinated tests.",
+    "evolutionarySignificance": "Foraminifera is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "globigerina-bulloides"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Foraminifera — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "archaeplastida",
+    "name": "Archaeplastida",
+    "scientificName": "Archaeplastida",
+    "rank": "Unranked Clade (Supergroup)",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eukarya"
+    ],
+    "description": "Eukaryotic supergroup united by primary plastid endosymbiosis from an ancestral cyanobacterium.",
+    "evolutionarySignificance": "Archaeplastida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "rhodophyta",
+      "plantae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Archaeplastida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "rhodophyta",
+    "name": "Rhodophyta",
+    "scientificName": "Rhodophyta",
+    "commonName": "Red Algae",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "archaeplastida"
+    ],
+    "description": "Photosynthetic eukaryotes lacking flagella and using phycobiliproteins.",
+    "evolutionarySignificance": "Rhodophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "porphyra-umbilicalis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Rhodophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "plantae",
+    "name": "Viridiplantae (Plantae)",
+    "scientificName": "Viridiplantae (Plantae)",
+    "commonName": "Green Plants",
+    "rank": "Kingdom / Clade",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "archaeplastida"
+    ],
+    "description": "Green algae and land plants possessing chlorophylls a and b and cellulosic cell walls.",
+    "evolutionarySignificance": "Viridiplantae (Plantae) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chlorophyta",
+      "streptophyta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Viridiplantae (Plantae) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chlorophyta",
+    "name": "Chlorophyta",
+    "scientificName": "Chlorophyta",
+    "commonName": "Green Algae",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "plantae"
+    ],
+    "description": "Aquatic green algae sister to Streptophyta.",
+    "evolutionarySignificance": "Chlorophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chlamydomonas-reinhardtii",
+      "volvox-carteri"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chlorophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "streptophyta",
+    "name": "Streptophyta",
+    "scientificName": "Streptophyta",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "plantae"
+    ],
+    "description": "Clade uniting charophyte green algae and all land plants (Embryophyta).",
+    "evolutionarySignificance": "Streptophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "charophyta",
+      "embryophyta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Streptophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "charophyta",
+    "name": "Charophyceae",
+    "scientificName": "Charophyceae",
+    "commonName": "Stoneworts",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "streptophyta"
+    ],
+    "description": "Freshwater green algae closely related to land plants.",
+    "evolutionarySignificance": "Charophyceae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chara-braunii"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Charophyceae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "embryophyta",
+    "name": "Embryophyta",
+    "scientificName": "Embryophyta",
+    "commonName": "Land Plants",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "streptophyta"
+    ],
+    "description": "Terrestrial plants with protected multicellular embryos and alternation of generations.",
+    "evolutionarySignificance": "Embryophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "bryophyta",
+      "marchantiophyta",
+      "tracheophyta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Embryophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bryophyta",
+    "name": "Bryophyta",
+    "scientificName": "Bryophyta",
+    "commonName": "Mosses",
+    "rank": "Phylum / Division",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "embryophyta"
+    ],
+    "description": "Non-vascular land plants with a dominant gametophyte generation.",
+    "evolutionarySignificance": "Bryophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "physcomitrium-patens"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bryophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "marchantiophyta",
+    "name": "Marchantiophyta",
+    "scientificName": "Marchantiophyta",
+    "commonName": "Liverworts",
+    "rank": "Phylum / Division",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "embryophyta"
+    ],
+    "description": "Early-diverging non-vascular land plants.",
+    "evolutionarySignificance": "Marchantiophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "marchantia-polymorpha"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Marchantiophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "tracheophyta",
+    "name": "Tracheophyta",
+    "scientificName": "Tracheophyta",
+    "commonName": "Vascular Plants",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "embryophyta"
+    ],
+    "description": "Land plants with lignified xylem and phloem vascular tissues.",
+    "evolutionarySignificance": "Tracheophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "lycopodiopsida",
+      "euphyllophyta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Tracheophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "lycopodiopsida",
+    "name": "Lycopodiopsida",
+    "scientificName": "Lycopodiopsida",
+    "commonName": "Lycophytes / Clubmosses",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "tracheophyta"
+    ],
+    "description": "Earliest-diverging extant lineage of vascular plants, bearing microphylls.",
+    "evolutionarySignificance": "Lycopodiopsida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "selaginella-moellendorffii"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Lycopodiopsida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "euphyllophyta",
+    "name": "Euphyllophyta",
+    "scientificName": "Euphyllophyta",
+    "commonName": "Euphyllophytes",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "tracheophyta"
+    ],
+    "description": "Vascular plants with true leaves (megaphylls), uniting ferns and seed plants.",
+    "evolutionarySignificance": "Euphyllophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "polypodiopsida",
+      "spermatophyta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Euphyllophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "polypodiopsida",
+    "name": "Polypodiopsida",
+    "scientificName": "Polypodiopsida",
+    "commonName": "Ferns",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "euphyllophyta"
+    ],
+    "description": "Spore-dispersing vascular plants with megaphyll fronds.",
+    "evolutionarySignificance": "Polypodiopsida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ceratopteris-richardii"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Polypodiopsida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "spermatophyta",
+    "name": "Spermatophyta",
+    "scientificName": "Spermatophyta",
+    "commonName": "Seed Plants",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "euphyllophyta"
+    ],
+    "description": "Vascular plants producing seeds containing protected embryos.",
+    "evolutionarySignificance": "Spermatophyta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "gymnospermae",
+      "angiospermae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Spermatophyta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "gymnospermae",
+    "name": "Gymnospermae",
+    "scientificName": "Gymnospermae",
+    "commonName": "Gymnosperms",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "spermatophyta"
+    ],
+    "description": "Seed plants bearing exposed ovules/seeds without enclosed carpels.",
+    "evolutionarySignificance": "Gymnospermae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "pinopsida",
+      "ginkgoopsida"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Gymnospermae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pinopsida",
+    "name": "Pinopsida",
+    "scientificName": "Pinopsida",
+    "commonName": "Conifers",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "gymnospermae"
+    ],
+    "description": "Cone-bearing woody gymnosperms such as pines and redwoods.",
+    "evolutionarySignificance": "Pinopsida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "pinus-taeda"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pinopsida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ginkgoopsida",
+    "name": "Ginkgoopsida",
+    "scientificName": "Ginkgoopsida",
+    "commonName": "Ginkgos",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "gymnospermae"
+    ],
+    "description": "Ancient gymnosperm lineage represented today solely by Ginkgo biloba.",
+    "evolutionarySignificance": "Ginkgoopsida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ginkgo-biloba"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ginkgoopsida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "angiospermae",
+    "name": "Angiospermae",
+    "scientificName": "Angiospermae",
+    "commonName": "Flowering Plants",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "spermatophyta"
+    ],
+    "description": "Seed plants producing flowers, double fertilization, and fruits enclosing seeds.",
+    "evolutionarySignificance": "Angiospermae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "monocotyledonae",
+      "eudicotyledonae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Angiospermae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "monocotyledonae",
+    "name": "Monocotyledonae",
+    "scientificName": "Monocotyledonae",
+    "commonName": "Monocots",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "angiospermae"
+    ],
+    "description": "Flowering plants with a single embryonic cotyledon, parallel leaf venation, and scattered vascular bundles.",
+    "evolutionarySignificance": "Monocotyledonae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "oryza-sativa",
+      "zea-mays"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Monocotyledonae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "eudicotyledonae",
+    "name": "Eudicotyledonae",
+    "scientificName": "Eudicotyledonae",
+    "commonName": "Eudicots",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "angiospermae"
+    ],
+    "description": "Flowering plants characterized by tricolpate pollen and two embryonic cotyledons.",
+    "evolutionarySignificance": "Eudicotyledonae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "arabidopsis-thaliana",
+      "quercus-robur"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Eudicotyledonae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "opisthokonta",
+    "name": "Opisthokonta",
+    "scientificName": "Opisthokonta",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eukarya"
+    ],
+    "description": "Major eukaryotic clade uniting animals, fungi, and unicellular relatives.",
+    "evolutionarySignificance": "Opisthokonta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "holomycota",
+      "holozoa"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Opisthokonta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "holomycota",
+    "name": "Holomycota (Nucletmycea)",
+    "scientificName": "Holomycota (Nucletmycea)",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "opisthokonta"
+    ],
+    "description": "Opisthokont clade containing Fungi and nucleariid amoebae.",
+    "evolutionarySignificance": "Holomycota (Nucletmycea) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "fungi"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Holomycota (Nucletmycea) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "fungi",
+    "name": "Fungi",
+    "scientificName": "Fungi",
+    "commonName": "Fungi",
+    "rank": "Kingdom / Clade",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "holomycota"
+    ],
+    "description": "Absorptive heterotrophs typically possessing chitinous cell walls.",
+    "evolutionarySignificance": "Fungi is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chytridiomycota",
+      "mucoromycota",
+      "ascomycota",
+      "basidiomycota"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Fungi — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chytridiomycota",
+    "name": "Chytridiomycota",
+    "scientificName": "Chytridiomycota",
+    "commonName": "Chytrids",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "fungi"
+    ],
+    "description": "Early-diverging aquatic fungi retaining flagellated zoospores.",
+    "evolutionarySignificance": "Chytridiomycota is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "batrachochytrium-dendrobatidis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chytridiomycota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "mucoromycota",
+    "name": "Mucoromycota",
+    "scientificName": "Mucoromycota",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "fungi"
+    ],
+    "description": "Terrestrial fungi including bread molds and arbuscular mycorrhizal relatives.",
+    "evolutionarySignificance": "Mucoromycota is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "rhizopus-stolonifer"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Mucoromycota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ascomycota",
+    "name": "Ascomycota",
+    "scientificName": "Ascomycota",
+    "commonName": "Sac Fungi",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "fungi"
+    ],
+    "description": "Largest fungal phylum, producing sexual ascospores inside an ascus.",
+    "evolutionarySignificance": "Ascomycota is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "saccharomycotina",
+      "pezizomycotina"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ascomycota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "saccharomycotina",
+    "name": "Saccharomycotina",
+    "scientificName": "Saccharomycotina",
+    "commonName": "True Yeasts",
+    "rank": "Subphylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ascomycota"
+    ],
+    "description": "Unicellular budding yeasts.",
+    "evolutionarySignificance": "Saccharomycotina is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "saccharomyces-cerevisiae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Saccharomycotina — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pezizomycotina",
+    "name": "Pezizomycotina",
+    "scientificName": "Pezizomycotina",
+    "commonName": "Filamentous Ascomycetes",
+    "rank": "Subphylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ascomycota"
+    ],
+    "description": "Filamentous sac fungi including molds, morels, and truffles.",
+    "evolutionarySignificance": "Pezizomycotina is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "neurospora-crassa"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pezizomycotina — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "basidiomycota",
+    "name": "Basidiomycota",
+    "scientificName": "Basidiomycota",
+    "commonName": "Club Fungi",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "fungi"
+    ],
+    "description": "Fungi producing basidiospores on club-shaped basidia, including mushrooms.",
+    "evolutionarySignificance": "Basidiomycota is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "amanita-muscaria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Basidiomycota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "holozoa",
+    "name": "Holozoa",
+    "scientificName": "Holozoa",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "opisthokonta"
+    ],
+    "description": "Opisthokont clade uniting animals (Metazoa) with their closest unicellular relatives (choanoflagellates, filastereans).",
+    "evolutionarySignificance": "Holozoa is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "choanoflagellata",
+      "animalia"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Holozoa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "choanoflagellata",
+    "name": "Choanoflagellata",
+    "scientificName": "Choanoflagellata",
+    "commonName": "Choanoflagellates",
+    "rank": "Class / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "holozoa"
+    ],
+    "description": "Free-living unicellular and colonial flagellates, the closest living sister group to Animalia.",
+    "evolutionarySignificance": "Choanoflagellata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "monosiga-brevicollis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Choanoflagellata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "animalia",
+    "name": "Metazoa (Animalia)",
+    "scientificName": "Metazoa (Animalia)",
+    "commonName": "Animals",
+    "rank": "Kingdom / Clade",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "holozoa"
+    ],
+    "description": "Multicellular heterotrophic eukaryotes with collagenous extracellular matrices and embryonic blastula stages.",
+    "evolutionarySignificance": "Metazoa (Animalia) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "porifera",
+      "ctenophora",
+      "cnidaria",
+      "bilateria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Metazoa (Animalia) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "porifera",
+    "name": "Porifera",
+    "scientificName": "Porifera",
+    "commonName": "Sponges",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "animalia"
+    ],
+    "description": "Filter-feeding aquatic animals with choanocyte-lined water canals.",
+    "evolutionarySignificance": "Porifera is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "amphimedon-queenslandica"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Porifera — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ctenophora",
+    "name": "Ctenophora",
+    "scientificName": "Ctenophora",
+    "commonName": "Comb Jellies",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "animalia"
+    ],
+    "description": "Marine biradial animals swimming via eight rows of ciliary comb plates.",
+    "evolutionarySignificance": "Ctenophora is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "mnemiopsis-leidyi"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ctenophora — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "cnidaria",
+    "name": "Cnidaria",
+    "scientificName": "Cnidaria",
+    "commonName": "Cnidarians",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "animalia"
+    ],
+    "description": "Radially symmetric aquatic animals possessing stinging cnidocytes.",
+    "evolutionarySignificance": "Cnidaria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "anthozoa",
+      "medusozoa"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Cnidaria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "anthozoa",
+    "name": "Anthozoa",
+    "scientificName": "Anthozoa",
+    "commonName": "Corals & Sea Anemones",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cnidaria"
+    ],
+    "description": "Cnidarians existing exclusively as polyps without a medusa stage.",
+    "evolutionarySignificance": "Anthozoa is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "nematostella-vectensis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Anthozoa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "medusozoa",
+    "name": "Medusozoa",
+    "scientificName": "Medusozoa",
+    "commonName": "Jellyfish & Hydroids",
+    "rank": "Subphylum / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cnidaria"
+    ],
+    "description": "Cnidarians typically alternating between polyp and free-swimming medusa stages.",
+    "evolutionarySignificance": "Medusozoa is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "hydra-vulgaris"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Medusozoa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bilateria",
+    "name": "Bilateria",
+    "scientificName": "Bilateria",
+    "commonName": "Bilaterians",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "animalia"
+    ],
+    "description": "Triploblastic animals with bilateral symmetry and centralized nervous system trends.",
+    "evolutionarySignificance": "Bilateria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "protostomia",
+      "deuterostomia"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bilateria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "protostomia",
+    "name": "Protostomia",
+    "scientificName": "Protostomia",
+    "commonName": "Protostomes",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "bilateria"
+    ],
+    "description": "Major bilaterian clade comprising Ecdysozoa and Spiralia.",
+    "evolutionarySignificance": "Protostomia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ecdysozoa",
+      "spiralia"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Protostomia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ecdysozoa",
+    "name": "Ecdysozoa",
+    "scientificName": "Ecdysozoa",
+    "commonName": "Molting Animals",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "protostomia"
+    ],
+    "description": "Protostomes that grow by shedding an external cuticle (ecdysis), including arthropods and nematodes.",
+    "evolutionarySignificance": "Ecdysozoa is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "nematoda",
+      "arthropoda"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ecdysozoa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "nematoda",
+    "name": "Nematoda",
+    "scientificName": "Nematoda",
+    "commonName": "Roundworms",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ecdysozoa"
+    ],
+    "description": "Unsegmented pseudocoelomate worms ubiquitous in soils, oceans, and parasitic niches.",
+    "evolutionarySignificance": "Nematoda is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "caenorhabditis-elegans"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Nematoda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "arthropoda",
+    "name": "Arthropoda",
+    "scientificName": "Arthropoda",
+    "commonName": "Arthropods",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ecdysozoa"
+    ],
+    "description": "Segmented ecdysozoans with jointed appendages and chitinous exoskeletons.",
+    "evolutionarySignificance": "Arthropoda is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chelicerata",
+      "pancrustacea"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Arthropoda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chelicerata",
+    "name": "Chelicerata",
+    "scientificName": "Chelicerata",
+    "commonName": "Spiders, Scorpions & Horseshoe Crabs",
+    "rank": "Subphylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "arthropoda"
+    ],
+    "description": "Arthropods possessing chelicerae mouthparts and lacking antennae.",
+    "evolutionarySignificance": "Chelicerata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "limulus-polyphemus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chelicerata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pancrustacea",
+    "name": "Pancrustacea",
+    "scientificName": "Pancrustacea",
+    "commonName": "Crustaceans & Insects",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "arthropoda"
+    ],
+    "description": "Clade uniting traditional crustaceans and hexapods (insects).",
+    "evolutionarySignificance": "Pancrustacea is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "branchiopoda",
+      "malacostraca",
+      "hexapoda"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pancrustacea — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "branchiopoda",
+    "name": "Branchiopoda",
+    "scientificName": "Branchiopoda",
+    "commonName": "Water Fleas & Fairy Shrimp",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "pancrustacea"
+    ],
+    "description": "Primarily freshwater crustaceans including Daphnia.",
+    "evolutionarySignificance": "Branchiopoda is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "daphnia-pulex"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Branchiopoda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "malacostraca",
+    "name": "Malacostraca",
+    "scientificName": "Malacostraca",
+    "commonName": "Crabs, Lobsters & Shrimp",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "pancrustacea"
+    ],
+    "description": "Largest class of crustaceans with specialized thoracic and abdominal appendages.",
+    "evolutionarySignificance": "Malacostraca is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "homarus-americanus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Malacostraca — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hexapoda",
+    "name": "Hexapoda",
+    "scientificName": "Hexapoda",
+    "commonName": "Six-legged Arthropods",
+    "rank": "Subphylum / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "pancrustacea"
+    ],
+    "description": "Arthropods with a three-part body (head, thorax, abdomen) and three pairs of thoracic legs.",
+    "evolutionarySignificance": "Hexapoda is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "insecta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hexapoda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "insecta",
+    "name": "Insecta",
+    "scientificName": "Insecta",
+    "commonName": "Insects",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hexapoda"
+    ],
+    "description": "The most species-rich animal class, characterized by ectognathous mouthparts and (ancestrally) wings.",
+    "evolutionarySignificance": "Insecta is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "drosophila-melanogaster",
+      "apis-mellifera"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Insecta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "spiralia",
+    "name": "Spiralia (Lophotrochozoa)",
+    "scientificName": "Spiralia (Lophotrochozoa)",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "protostomia"
+    ],
+    "description": "Protostomes including molluscs, annelids, and flatworms.",
+    "evolutionarySignificance": "Spiralia (Lophotrochozoa) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "platyhelminthes",
+      "annelida",
+      "mollusca"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Spiralia (Lophotrochozoa) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "platyhelminthes",
+    "name": "Platyhelminthes",
+    "scientificName": "Platyhelminthes",
+    "commonName": "Flatworms",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "spiralia"
+    ],
+    "description": "Acoelomate bilaterians including free-living planarians and parasitic flukes/tapeworms.",
+    "evolutionarySignificance": "Platyhelminthes is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "schmidtea-mediterranea"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Platyhelminthes — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "annelida",
+    "name": "Annelida",
+    "scientificName": "Annelida",
+    "commonName": "Segmented Worms",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "spiralia"
+    ],
+    "description": "Segmented spiralian worms including earthworms, leeches, and marine polychaetes.",
+    "evolutionarySignificance": "Annelida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "lumbricus-terrestris"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Annelida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "mollusca",
+    "name": "Mollusca",
+    "scientificName": "Mollusca",
+    "commonName": "Molluscs",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "spiralia"
+    ],
+    "description": "Soft-bodied spiralians with a mantle, muscular foot, and visceral mass.",
+    "evolutionarySignificance": "Mollusca is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "gastropoda",
+      "bivalvia",
+      "cephalopoda"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Mollusca — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "gastropoda",
+    "name": "Gastropoda",
+    "scientificName": "Gastropoda",
+    "commonName": "Snails & Slugs",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "mollusca"
+    ],
+    "description": "Molluscs undergoing embryonic torsion, inhabiting marine, freshwater, and terrestrial biomes.",
+    "evolutionarySignificance": "Gastropoda is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "aplysia-californica"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Gastropoda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bivalvia",
+    "name": "Bivalvia",
+    "scientificName": "Bivalvia",
+    "commonName": "Clams, Oysters & Mussels",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "mollusca"
+    ],
+    "description": "Filter-feeding molluscs enclosed in a two-valved hinged shell.",
+    "evolutionarySignificance": "Bivalvia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "crassostrea-gigas"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bivalvia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "cephalopoda",
+    "name": "Cephalopoda",
+    "scientificName": "Cephalopoda",
+    "commonName": "Octopuses, Squid & Cuttlefish",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "mollusca"
+    ],
+    "description": "Active marine molluscs with circumoral arms/tentacles, camera eyes, and complex brains.",
+    "evolutionarySignificance": "Cephalopoda is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "octopus-vulgaris"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Cephalopoda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "deuterostomia",
+    "name": "Deuterostomia",
+    "scientificName": "Deuterostomia",
+    "commonName": "Deuterostomes",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "bilateria"
+    ],
+    "description": "Bilaterian clade uniting Echinodermata, Hemichordata, and Chordata.",
+    "evolutionarySignificance": "Deuterostomia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "echinodermata",
+      "chordata"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Deuterostomia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "echinodermata",
+    "name": "Echinodermata",
+    "scientificName": "Echinodermata",
+    "commonName": "Echinoderms",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "deuterostomia"
+    ],
+    "description": "Marine deuterostomes with pentaradial adult symmetry and water vascular systems.",
+    "evolutionarySignificance": "Echinodermata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "strongylocentrotus-purpuratus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Echinodermata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chordata",
+    "name": "Chordata",
+    "scientificName": "Chordata",
+    "commonName": "Chordates",
+    "rank": "Phylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "deuterostomia"
+    ],
+    "description": "Deuterostomes characterized by a notochord, dorsal hollow nerve cord, pharyngeal slits, and post-anal tail.",
+    "evolutionarySignificance": "Chordata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "tunicata",
+      "cephalochordata",
+      "vertebrata"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chordata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "tunicata",
+    "name": "Tunicata (Urochordata)",
+    "scientificName": "Tunicata (Urochordata)",
+    "commonName": "Tunicates / Sea Squirts",
+    "rank": "Subphylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chordata"
+    ],
+    "description": "Filter-feeding marine chordates, the closest invertebrate sister group to Vertebrata.",
+    "evolutionarySignificance": "Tunicata (Urochordata) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ciona-intestinalis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Tunicata (Urochordata) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "cephalochordata",
+    "name": "Cephalochordata",
+    "scientificName": "Cephalochordata",
+    "commonName": "Lancelets",
+    "rank": "Subphylum",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chordata"
+    ],
+    "description": "Small fish-like marine chordates retaining a persistent notochord throughout life.",
+    "evolutionarySignificance": "Cephalochordata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "branchiostoma-floridae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Cephalochordata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "vertebrata",
+    "name": "Vertebrata",
+    "scientificName": "Vertebrata",
+    "commonName": "Vertebrates",
+    "rank": "Subphylum / Clade",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chordata"
+    ],
+    "description": "Chordates with a cranium, neural crest derivatives, and vertebral elements.",
+    "evolutionarySignificance": "Vertebrata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "cyclostomata",
+      "gnathostomata"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Vertebrata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "cyclostomata",
+    "name": "Cyclostomata",
+    "scientificName": "Cyclostomata",
+    "commonName": "Jawless Vertebrates",
+    "rank": "Superclass / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "vertebrata"
+    ],
+    "description": "Extant jawless vertebrates comprising lampreys and hagfishes.",
+    "evolutionarySignificance": "Cyclostomata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "petromyzon-marinus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Cyclostomata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "gnathostomata",
+    "name": "Gnathostomata",
+    "scientificName": "Gnathostomata",
+    "commonName": "Jawed Vertebrates",
+    "rank": "Infraphylum / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "vertebrata"
+    ],
+    "description": "Vertebrates possessing hinged jaws derived from anterior pharyngeal arches and paired appendages.",
+    "evolutionarySignificance": "Gnathostomata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chondrichthyes",
+      "osteichthyes"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Gnathostomata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chondrichthyes",
+    "name": "Chondrichthyes",
+    "scientificName": "Chondrichthyes",
+    "commonName": "Cartilaginous Fishes",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "gnathostomata"
+    ],
+    "description": "Jawed fishes with cartilaginous skeletons, including sharks, rays, and chimaeras.",
+    "evolutionarySignificance": "Chondrichthyes is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "carcharodon-carcharias"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chondrichthyes — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "osteichthyes",
+    "name": "Osteichthyes (Euteleostomi)",
+    "scientificName": "Osteichthyes (Euteleostomi)",
+    "commonName": "Bony Vertebrates",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "gnathostomata"
+    ],
+    "description": "Jawed vertebrates with endochondral bone and lungs/swim bladders, uniting ray-finned fishes and tetrapods.",
+    "evolutionarySignificance": "Osteichthyes (Euteleostomi) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "actinopterygii",
+      "sarcopterygii"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Osteichthyes (Euteleostomi) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "actinopterygii",
+    "name": "Actinopterygii",
+    "scientificName": "Actinopterygii",
+    "commonName": "Ray-finned Fishes",
+    "rank": "Class / Clade",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "osteichthyes"
+    ],
+    "description": "Bony fishes with fins supported by dermal bony rays (lepidotrichia).",
+    "evolutionarySignificance": "Actinopterygii is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "danio-rerio"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Actinopterygii — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "sarcopterygii",
+    "name": "Sarcopterygii",
+    "scientificName": "Sarcopterygii",
+    "commonName": "Lobe-finned Vertebrates",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "osteichthyes"
+    ],
+    "description": "Bony vertebrates with muscular, bone-supported paired fins/limbs; includes coelacanths, lungfishes, and tetrapods.",
+    "evolutionarySignificance": "Sarcopterygii is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "coelacanthiformes",
+      "dipnoi",
+      "tetrapoda"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Sarcopterygii — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "coelacanthiformes",
+    "name": "Coelacanthiformes",
+    "scientificName": "Coelacanthiformes",
+    "commonName": "Coelacanths",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sarcopterygii"
+    ],
+    "description": "Deep-sea lobe-finned fishes retaining an intracranial joint and fat-filled swim bladder.",
+    "evolutionarySignificance": "Coelacanthiformes is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "latimeria-chalumnae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Coelacanthiformes — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "dipnoi",
+    "name": "Dipnoi",
+    "scientificName": "Dipnoi",
+    "commonName": "Lungfishes",
+    "rank": "Subclass / Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sarcopterygii"
+    ],
+    "description": "Freshwater lobe-finned fishes capable of air breathing via true lungs; closest living fish relatives of tetrapods.",
+    "evolutionarySignificance": "Dipnoi is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "neoceratodus-forsteri"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Dipnoi — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "tetrapoda",
+    "name": "Tetrapoda",
+    "scientificName": "Tetrapoda",
+    "commonName": "Tetrapods",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sarcopterygii"
+    ],
+    "description": "Sarcopterygians with weight-bearing limbs and digits adapted for terrestrial locomotion.",
+    "evolutionarySignificance": "Tetrapoda is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "amphibia",
+      "amniota"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Tetrapoda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "amphibia",
+    "name": "Amphibia",
+    "scientificName": "Amphibia",
+    "commonName": "Amphibians",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "tetrapoda"
+    ],
+    "description": "Non-amniote tetrapods with permeable skin and anamniote eggs.",
+    "evolutionarySignificance": "Amphibia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "anura",
+      "urodela"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Amphibia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "anura",
+    "name": "Anura",
+    "scientificName": "Anura",
+    "commonName": "Frogs & Toads",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "amphibia"
+    ],
+    "description": "Tailless amphibians specialized for jumping and swimming.",
+    "evolutionarySignificance": "Anura is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "xenopus-laevis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Anura — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "urodela",
+    "name": "Urodela (Caudata)",
+    "scientificName": "Urodela (Caudata)",
+    "commonName": "Salamanders & Newts",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "amphibia"
+    ],
+    "description": "Tailed amphibians with remarkable limb and organ regeneration.",
+    "evolutionarySignificance": "Urodela (Caudata) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ambystoma-mexicanum"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Urodela (Caudata) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "amniota",
+    "name": "Amniota",
+    "scientificName": "Amniota",
+    "commonName": "Amniotes",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "tetrapoda"
+    ],
+    "description": "Tetrapods with amniotic extraembryonic membranes enabling terrestrial reproduction.",
+    "evolutionarySignificance": "Amniota is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "sauropsida",
+      "synapsida"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Amniota — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "sauropsida",
+    "name": "Sauropsida",
+    "scientificName": "Sauropsida",
+    "commonName": "Reptiles & Birds",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "amniota"
+    ],
+    "description": "Amniote clade uniting turtles, lepidosaurs, crocodilians, and avian dinosaurs (birds).",
+    "evolutionarySignificance": "Sauropsida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "testudines",
+      "lepidosauria",
+      "archosauria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Sauropsida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "testudines",
+    "name": "Testudines",
+    "scientificName": "Testudines",
+    "commonName": "Turtles & Tortoises",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sauropsida"
+    ],
+    "description": "Sauropsids enclosed in a bony carapace and plastron derived from ribs and vertebrae.",
+    "evolutionarySignificance": "Testudines is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chelonia-mydas"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Testudines — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "lepidosauria",
+    "name": "Lepidosauria",
+    "scientificName": "Lepidosauria",
+    "commonName": "Lizards, Snakes & Tuatara",
+    "rank": "Superorder / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sauropsida"
+    ],
+    "description": "Scaled sauropsids with overlapping epidermal scales and transverse cloacal slits.",
+    "evolutionarySignificance": "Lepidosauria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "anolis-carolinensis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Lepidosauria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "archosauria",
+    "name": "Archosauria",
+    "scientificName": "Archosauria",
+    "commonName": "Crocodilians & Birds",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "sauropsida"
+    ],
+    "description": "Diapsid clade uniting crocodilians, extinct non-avian dinosaurs/pterosaurs, and living birds.",
+    "evolutionarySignificance": "Archosauria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "crocodylia",
+      "aves"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Archosauria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "crocodylia",
+    "name": "Crocodylia",
+    "scientificName": "Crocodylia",
+    "commonName": "Crocodiles & Alligators",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "archosauria"
+    ],
+    "description": "Semi-aquatic predatory archosaurs with four-chambered hearts and parental care.",
+    "evolutionarySignificance": "Crocodylia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "alligator-mississippiensis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Crocodylia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "aves",
+    "name": "Aves",
+    "scientificName": "Aves",
+    "commonName": "Birds",
+    "rank": "Class / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "archosauria"
+    ],
+    "description": "Feathered, endothermic theropod dinosaurs adapted for powered flight (or secondarily flightless).",
+    "evolutionarySignificance": "Aves is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "gallus-gallus",
+      "corvus-corax"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Aves — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "synapsida",
+    "name": "Synapsida",
+    "scientificName": "Synapsida",
+    "commonName": "Synapsids",
+    "rank": "Unranked Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "amniota"
+    ],
+    "description": "Amniotes characterized by a single lower temporal fenestra; the lineage leading to all mammals.",
+    "evolutionarySignificance": "Synapsida is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "mammalia"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Synapsida — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "mammalia",
+    "name": "Mammalia",
+    "scientificName": "Mammalia",
+    "commonName": "Mammals",
+    "rank": "Class",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "synapsida"
+    ],
+    "description": "Endothermic synapsids with mammary glands, hair/fur, and three middle ear ossicles.",
+    "evolutionarySignificance": "Mammalia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "monotremata",
+      "theria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Mammalia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "monotremata",
+    "name": "Monotremata",
+    "scientificName": "Monotremata",
+    "commonName": "Egg-laying Mammals",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "mammalia"
+    ],
+    "description": "Early-diverging mammals that lay leathery eggs and secrete milk without nipples.",
+    "evolutionarySignificance": "Monotremata is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ornithorhynchus-anatinus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Monotremata — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "theria",
+    "name": "Theria",
+    "scientificName": "Theria",
+    "commonName": "Live-bearing Mammals",
+    "rank": "Subclass / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "mammalia"
+    ],
+    "description": "Mammals giving birth to live young without a shelled egg, uniting marsupials and placentals.",
+    "evolutionarySignificance": "Theria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "marsupialia",
+      "eutheria"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Theria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "marsupialia",
+    "name": "Marsupialia",
+    "scientificName": "Marsupialia",
+    "commonName": "Marsupials",
+    "rank": "Infraclass / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "theria"
+    ],
+    "description": "Therian mammals giving birth to altricial young that complete development while attached to teats (often in a pouch).",
+    "evolutionarySignificance": "Marsupialia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "macropus-rufus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Marsupialia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "eutheria",
+    "name": "Eutheria (Placentalia)",
+    "scientificName": "Eutheria (Placentalia)",
+    "commonName": "Placental Mammals",
+    "rank": "Infraclass / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "theria"
+    ],
+    "description": "Therian mammals with prolonged intrauterine gestation nourished via a chorioallantoic placenta.",
+    "evolutionarySignificance": "Eutheria (Placentalia) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "afrotheria",
+      "xenarthra",
+      "laurasiatheria",
+      "euarchontoglires"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Eutheria (Placentalia) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "afrotheria",
+    "name": "Afrotheria",
+    "scientificName": "Afrotheria",
+    "commonName": "Elephants, Manatees & Tenrecs",
+    "rank": "Superorder / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eutheria"
+    ],
+    "description": "Placental mammal clade of African evolutionary origin.",
+    "evolutionarySignificance": "Afrotheria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "loxodonta-africana"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Afrotheria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "xenarthra",
+    "name": "Xenarthra",
+    "scientificName": "Xenarthra",
+    "commonName": "Sloths, Anteaters & Armadillos",
+    "rank": "Superorder / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eutheria"
+    ],
+    "description": "Placental mammals native to the Americas with specialized vertebral articulations (xenarthrales).",
+    "evolutionarySignificance": "Xenarthra is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "bradypus-tridactylus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Xenarthra — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "laurasiatheria",
+    "name": "Laurasiatheria",
+    "scientificName": "Laurasiatheria",
+    "rank": "Superorder / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eutheria"
+    ],
+    "description": "Major placental clade uniting bats, carnivorans, whales, ungulates, and hedgehogs.",
+    "evolutionarySignificance": "Laurasiatheria is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "chiroptera",
+      "carnivora",
+      "cetartiodactyla"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Laurasiatheria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chiroptera",
+    "name": "Chiroptera",
+    "scientificName": "Chiroptera",
+    "commonName": "Bats",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "laurasiatheria"
+    ],
+    "description": "The only mammals capable of sustained powered flight.",
+    "evolutionarySignificance": "Chiroptera is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "pteropus-vampyrus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chiroptera — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "carnivora",
+    "name": "Carnivora",
+    "scientificName": "Carnivora",
+    "commonName": "Carnivorans",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "laurasiatheria"
+    ],
+    "description": "Laurasiatherian mammals typically possessing carnassial shearing teeth.",
+    "evolutionarySignificance": "Carnivora is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "panthera-leo",
+      "canis-lupus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Carnivora — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "cetartiodactyla",
+    "name": "Artiodactyla (Cetartiodactyla)",
+    "scientificName": "Artiodactyla (Cetartiodactyla)",
+    "commonName": "Even-toed Ungulates & Whales",
+    "rank": "Order / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "laurasiatheria"
+    ],
+    "description": "Clade uniting terrestrial even-toed ungulates (cattle, deer, hippos) and marine cetaceans.",
+    "evolutionarySignificance": "Artiodactyla (Cetartiodactyla) is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "cetacea"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Artiodactyla (Cetartiodactyla) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "cetacea",
+    "name": "Cetacea",
+    "scientificName": "Cetacea",
+    "commonName": "Whales, Dolphins & Porpoises",
+    "rank": "Infraorder / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cetartiodactyla"
+    ],
+    "description": "Fully aquatic mammals nested within Artiodactyla as sister to hippopotamuses.",
+    "evolutionarySignificance": "Cetacea is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "balaenoptera-musculus",
+      "orcinus-orca"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Cetacea — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "euarchontoglires",
+    "name": "Euarchontoglires",
+    "scientificName": "Euarchontoglires",
+    "rank": "Superorder / Clade",
+    "nodeType": "clade",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eutheria"
+    ],
+    "description": "Placental superorder uniting Glires (rodents, lagomorphs) and Euarchonta (primates, colugos, treeshrews).",
+    "evolutionarySignificance": "Euarchontoglires is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "rodentia",
+      "primates"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Euarchontoglires — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "rodentia",
+    "name": "Rodentia",
+    "scientificName": "Rodentia",
+    "commonName": "Rodents",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "euarchontoglires"
+    ],
+    "description": "Most speciose mammalian order, with continuously growing incisors.",
+    "evolutionarySignificance": "Rodentia is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "mus-musculus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Rodentia — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "primates",
+    "name": "Primates",
+    "scientificName": "Primates",
+    "commonName": "Primates",
+    "rank": "Order",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "euarchontoglires"
+    ],
+    "description": "Euarchontoglires mammals with grasping digits, stereoscopic vision, and relatively large brains.",
+    "evolutionarySignificance": "Primates is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "strepsirrhini",
+      "haplorhini"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Primates — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "strepsirrhini",
+    "name": "Strepsirrhini",
+    "scientificName": "Strepsirrhini",
+    "commonName": "Lemurs, Lorises & Galagos",
+    "rank": "Suborder",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "primates"
+    ],
+    "description": "Wet-nosed primates retaining a rhinarium and toothcomb.",
+    "evolutionarySignificance": "Strepsirrhini is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "lemur-catta"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Strepsirrhini — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "haplorhini",
+    "name": "Haplorhini",
+    "scientificName": "Haplorhini",
+    "commonName": "Tarsiers, Monkeys & Apes",
+    "rank": "Suborder",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "primates"
+    ],
+    "description": "Dry-nosed primates lacking a wet rhinarium, with enhanced color vision and larger brains.",
+    "evolutionarySignificance": "Haplorhini is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "simiiformes"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Haplorhini — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "simiiformes",
+    "name": "Simiiformes",
+    "scientificName": "Simiiformes",
+    "commonName": "Simians (Monkeys & Apes)",
+    "rank": "Infraorder",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "haplorhini"
+    ],
+    "description": "Clade uniting New World monkeys (Platyrrhini) and Old World monkeys & apes (Catarrhini).",
+    "evolutionarySignificance": "Simiiformes is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "catarrhini"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Simiiformes — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "catarrhini",
+    "name": "Catarrhini",
+    "scientificName": "Catarrhini",
+    "commonName": "Old World Monkeys & Apes",
+    "rank": "Parvorder",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "simiiformes"
+    ],
+    "description": "Downward-nostril simians native to Africa and Eurasia, with 2.1.2.3 dental formula.",
+    "evolutionarySignificance": "Catarrhini is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "hominoidea"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Catarrhini — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hominoidea",
+    "name": "Hominoidea",
+    "scientificName": "Hominoidea",
+    "commonName": "Apes",
+    "rank": "Superfamily",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "catarrhini"
+    ],
+    "description": "Tailless catarrhines with broad chests and mobile shoulder joints adapted for suspensory locomotion.",
+    "evolutionarySignificance": "Hominoidea is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "hylobatidae",
+      "hominidae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hominoidea — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hylobatidae",
+    "name": "Hylobatidae",
+    "scientificName": "Hylobatidae",
+    "commonName": "Gibbons (Lesser Apes)",
+    "rank": "Family",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hominoidea"
+    ],
+    "description": "Small, brachiating Southeast Asian apes.",
+    "evolutionarySignificance": "Hylobatidae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "hylobates-lar"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hylobatidae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hominidae",
+    "name": "Hominidae",
+    "scientificName": "Hominidae",
+    "commonName": "Great Apes",
+    "rank": "Family",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hominoidea"
+    ],
+    "description": "Large-bodied apes comprising orangutans, gorillas, chimpanzees, bonobos, and humans.",
+    "evolutionarySignificance": "Hominidae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "ponginae",
+      "homininae"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hominidae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ponginae",
+    "name": "Ponginae",
+    "scientificName": "Ponginae",
+    "commonName": "Orangutans",
+    "rank": "Subfamily",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hominidae"
+    ],
+    "description": "Asian great apes (genus Pongo).",
+    "evolutionarySignificance": "Ponginae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "pongo-pygmaeus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ponginae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homininae",
+    "name": "Homininae",
+    "scientificName": "Homininae",
+    "commonName": "African Great Apes & Humans",
+    "rank": "Subfamily",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hominidae"
+    ],
+    "description": "Clade uniting gorillas, chimpanzees, bonobos, and humans.",
+    "evolutionarySignificance": "Homininae is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "gorillini",
+      "hominini"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homininae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "gorillini",
+    "name": "Gorillini",
+    "scientificName": "Gorillini",
+    "commonName": "Gorillas",
+    "rank": "Tribe",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homininae"
+    ],
+    "description": "Largest living primates, native to central African forests.",
+    "evolutionarySignificance": "Gorillini is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "gorilla-gorilla"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Gorillini — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hominini",
+    "name": "Hominini",
+    "scientificName": "Hominini",
+    "commonName": "Chimpanzees, Bonobos & Hominins",
+    "rank": "Tribe",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homininae"
+    ],
+    "description": "Clade uniting Pan, Australopithecus, and Homo.",
+    "evolutionarySignificance": "Hominini is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "pan",
+      "australopithecus",
+      "homo"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hominini — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pan",
+    "name": "Pan",
+    "scientificName": "Pan",
+    "commonName": "Chimpanzees & Bonobos",
+    "rank": "Genus",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hominini"
+    ],
+    "description": "Closest living sister genus to Homo.",
+    "evolutionarySignificance": "Pan is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "pan-troglodytes",
+      "pan-paniscus"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pan — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "australopithecus",
+    "name": "Australopithecus",
+    "scientificName": "Australopithecus",
+    "commonName": "Australopithecines (Extinct)",
+    "rank": "Genus",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hominini"
+    ],
+    "description": "Extinct Pliocene–Pleistocene bipedal hominins from Africa, including Australopithecus afarensis.",
+    "evolutionarySignificance": "Australopithecus is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "australopithecus-afarensis"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Australopithecus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo",
+    "name": "Homo",
+    "scientificName": "Homo",
+    "commonName": "Humans & Archaic Hominins",
+    "rank": "Genus",
+    "nodeType": "taxonomic",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hominini"
+    ],
+    "description": "Bipedal hominins characterized by expanded brain volume, stone tool technologies, and complex culture.",
+    "evolutionarySignificance": "Homo is a key evolutionary lineage within Domain Eukarya.",
+    "childIds": [
+      "homo-habilis",
+      "homo-erectus",
+      "homo-floresiensis",
+      "homo-naledi",
+      "homo-heidelbergensis",
+      "homo-neanderthalensis",
+      "denisovans",
+      "homo-sapiens"
+    ],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  }
+]

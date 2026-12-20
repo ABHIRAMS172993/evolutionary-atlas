@@ -1,0 +1,34 @@
+[
+  {
+    "id": "luca",
+    "name": "LUCA",
+    "label": "Ancestral Population",
+    "color": "#d97706",
+    "accent": "#f59e0b",
+    "summary": "Reconstructed ancestral population from which all extant cellular life—Bacteria, Archaea, and Eukarya—descends."
+  },
+  {
+    "id": "bacteria",
+    "name": "Bacteria",
+    "label": "Domain Bacteria",
+    "color": "#0284c7",
+    "accent": "#38bdf8",
+    "summary": "Prokaryotic microorganisms characterized by peptidoglycan cell walls, ester-linked membrane lipids, and immense metabolic diversity."
+  },
+  {
+    "id": "archaea",
+    "name": "Archaea",
+    "label": "Domain Archaea",
+    "color": "#9333ea",
+    "accent": "#c084fc",
+    "summary": "Prokaryotic microorganisms with ether-linked isoprenoid membrane lipids and informational machinery closely related to eukaryotes."
+  },
+  {
+    "id": "eukarya",
+    "name": "Eukarya",
+    "label": "Domain Eukarya",
+    "color": "#059669",
+    "accent": "#34d399",
+    "summary": "Organisms whose cells possess a membrane-bound nucleus, endomembrane system, and mitochondria acquired via endosymbiosis."
+  }
+]

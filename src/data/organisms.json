@@ -1,0 +1,2387 @@
+[
+  {
+    "id": "wolbachia-pipientis",
+    "name": "Wolbachia pipientis",
+    "scientificName": "Wolbachia pipientis",
+    "commonName": "Wolbachia Endosymbiont",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "rickettsiales"
+    ],
+    "description": "Obligate intracellular alphaproteobacterium manipulating arthropod reproduction.",
+    "evolutionarySignificance": "Wolbachia pipientis (Wolbachia Endosymbiont) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Wolbachia pipientis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "rhizobium-leguminosarum",
+    "name": "Rhizobium leguminosarum",
+    "scientificName": "Rhizobium leguminosarum",
+    "commonName": "Nitrogen-fixing Root Bacterium",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "rhizobiales"
+    ],
+    "description": "Forms symbiotic root nodules on legumes, fixing atmospheric N₂ into ammonia.",
+    "evolutionarySignificance": "Rhizobium leguminosarum (Nitrogen-fixing Root Bacterium) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Rhizobium leguminosarum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "neisseria-meningitidis",
+    "name": "Neisseria meningitidis",
+    "scientificName": "Neisseria meningitidis",
+    "commonName": "Meningococcus",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "betaproteobacteria"
+    ],
+    "description": "Gram-negative diplococcus colonizing the human nasopharynx.",
+    "evolutionarySignificance": "Neisseria meningitidis (Meningococcus) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Neisseria meningitidis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "escherichia-coli",
+    "name": "Escherichia coli",
+    "scientificName": "Escherichia coli",
+    "commonName": "E. coli",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "enterobacterales"
+    ],
+    "description": "Cornerstone model organism for molecular genetics and experimental evolution.",
+    "evolutionarySignificance": "Escherichia coli (E. coli) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Escherichia coli — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "salmonella-enterica",
+    "name": "Salmonella enterica",
+    "scientificName": "Salmonella enterica",
+    "commonName": "Salmonella",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "enterobacterales"
+    ],
+    "description": "Facultative intracellular gammaproteobacterium closely related to E. coli.",
+    "evolutionarySignificance": "Salmonella enterica (Salmonella) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Salmonella enterica — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pseudomonas-aeruginosa",
+    "name": "Pseudomonas aeruginosa",
+    "scientificName": "Pseudomonas aeruginosa",
+    "commonName": "Pseudomonas",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "pseudomonadales"
+    ],
+    "description": "Versatile environmental bacterium known for biofilm formation.",
+    "evolutionarySignificance": "Pseudomonas aeruginosa (Pseudomonas) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pseudomonas aeruginosa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "vibrio-cholerae",
+    "name": "Vibrio cholerae",
+    "scientificName": "Vibrio cholerae",
+    "commonName": "Vibrio",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "vibrionales"
+    ],
+    "description": "Aquatic comma-shaped bacterium harboring two circular chromosomes.",
+    "evolutionarySignificance": "Vibrio cholerae (Vibrio) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Vibrio cholerae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "prochlorococcus-marinus",
+    "name": "Prochlorococcus marinus",
+    "scientificName": "Prochlorococcus marinus",
+    "commonName": "Marine Picocyanobacterium",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "cyanobacteria"
+    ],
+    "description": "Smallest and most abundant photosynthetic organism on Earth.",
+    "evolutionarySignificance": "Prochlorococcus marinus (Marine Picocyanobacterium) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Prochlorococcus marinus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "nostoc-commune",
+    "name": "Nostoc commune",
+    "scientificName": "Nostoc commune",
+    "commonName": "Star Jelly Cyanobacterium",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "nostocales"
+    ],
+    "description": "Colonial filamentous cyanobacterium fixing both carbon and nitrogen.",
+    "evolutionarySignificance": "Nostoc commune (Star Jelly Cyanobacterium) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Nostoc commune — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bacillus-subtilis",
+    "name": "Bacillus subtilis",
+    "scientificName": "Bacillus subtilis",
+    "commonName": "Hay Bacillus",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacillales"
+    ],
+    "description": "Model Gram-positive bacterium capable of endospore formation and natural competence.",
+    "evolutionarySignificance": "Bacillus subtilis (Hay Bacillus) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bacillus subtilis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "staphylococcus-aureus",
+    "name": "Staphylococcus aureus",
+    "scientificName": "Staphylococcus aureus",
+    "commonName": "Staph",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacillales"
+    ],
+    "description": "Gram-positive coccus forming grape-like clusters.",
+    "evolutionarySignificance": "Staphylococcus aureus (Staph) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Staphylococcus aureus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "lactobacillus-acidophilus",
+    "name": "Lactobacillus acidophilus",
+    "scientificName": "Lactobacillus acidophilus",
+    "commonName": "Acidophilus",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "lactobacillales"
+    ],
+    "description": "Lactic acid-producing bacterium common in fermented foods and microbiomes.",
+    "evolutionarySignificance": "Lactobacillus acidophilus (Acidophilus) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Lactobacillus acidophilus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "streptomyces-coelicolor",
+    "name": "Streptomyces coelicolor",
+    "scientificName": "Streptomyces coelicolor",
+    "commonName": "Soil Actinomycete",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "actinomycetota"
+    ],
+    "description": "Filamentous soil bacterium producing diverse natural antibiotics.",
+    "evolutionarySignificance": "Streptomyces coelicolor (Soil Actinomycete) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Streptomyces coelicolor — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bacteroides-fragilis",
+    "name": "Bacteroides fragilis",
+    "scientificName": "Bacteroides fragilis",
+    "commonName": "Gut Bacteroides",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "bacteroidota"
+    ],
+    "description": "Abundant anaerobic human gut symbiont aiding polysaccharide digestion.",
+    "evolutionarySignificance": "Bacteroides fragilis (Gut Bacteroides) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bacteroides fragilis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "borrelia-burgdorferi",
+    "name": "Borrelia burgdorferi",
+    "scientificName": "Borrelia burgdorferi",
+    "commonName": "Lyme Spirochete",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "spirochaetota"
+    ],
+    "description": "Tick-transmitted spirochete possessing a linear chromosome and plasmids.",
+    "evolutionarySignificance": "Borrelia burgdorferi (Lyme Spirochete) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Borrelia burgdorferi — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "deinococcus-radiodurans",
+    "name": "Deinococcus radiodurans",
+    "scientificName": "Deinococcus radiodurans",
+    "commonName": "Polyextremophile Bacterium",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "bacteria",
+    "parentIds": [
+      "deinococcota"
+    ],
+    "description": "Extraordinarily resistant to ionizing radiation via rapid DNA double-strand break repair.",
+    "evolutionarySignificance": "Deinococcus radiodurans (Polyextremophile Bacterium) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Deinococcus radiodurans — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "promethearchaeum-syntrophicum",
+    "name": "Promethearchaeum syntrophicum",
+    "scientificName": "Promethearchaeum syntrophicum",
+    "commonName": "Lokiarchaeon MK-D1",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "lokiarchaeia"
+    ],
+    "description": "First cultured Asgard archaeon, displaying long branching membrane protrusions.",
+    "evolutionarySignificance": "Promethearchaeum syntrophicum (Lokiarchaeon MK-D1) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Promethearchaeum syntrophicum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hodarchaeum-lineage",
+    "name": "Candidatus Hodarchaeum",
+    "scientificName": "Candidatus Hodarchaeum",
+    "commonName": "Heimdallarchaeon",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "heimdallarchaeia"
+    ],
+    "description": "Unicellular Asgard archaeon inferred to be among the closest prokaryotic relatives of eukaryotes.",
+    "evolutionarySignificance": "Candidatus Hodarchaeum (Heimdallarchaeon) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Candidatus Hodarchaeum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "methanocaldococcus-jannaschii",
+    "name": "Methanocaldococcus jannaschii",
+    "scientificName": "Methanocaldococcus jannaschii",
+    "commonName": "Deep-Sea Methanogen",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "methanococci"
+    ],
+    "description": "Hyperthermophilic hydrothermal-vent archaeon; first archaeon with a sequenced genome.",
+    "evolutionarySignificance": "Methanocaldococcus jannaschii (Deep-Sea Methanogen) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Methanocaldococcus jannaschii — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "halobacterium-salinarum",
+    "name": "Halobacterium salinarum",
+    "scientificName": "Halobacterium salinarum",
+    "commonName": "Salt-Loving Archaeon",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "halobacteria"
+    ],
+    "description": "Extreme halophile using bacteriorhodopsin for light-driven proton pumping.",
+    "evolutionarySignificance": "Halobacterium salinarum (Salt-Loving Archaeon) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Halobacterium salinarum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "sulfolobus-acidocaldarius",
+    "name": "Sulfolobus acidocaldarius",
+    "scientificName": "Sulfolobus acidocaldarius",
+    "commonName": "Thermoacidophilic Archaeon",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "sulfolobales"
+    ],
+    "description": "Hot-spring archaeon with tetraether monolayer membranes and CRISPR immunity.",
+    "evolutionarySignificance": "Sulfolobus acidocaldarius (Thermoacidophilic Archaeon) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Sulfolobus acidocaldarius — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "nitrosopumilus-maritimus",
+    "name": "Nitrosopumilus maritimus",
+    "scientificName": "Nitrosopumilus maritimus",
+    "commonName": "Marine Ammonia Oxidizer",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "nitrososphaeria"
+    ],
+    "description": "Ubiquitous marine archaeon driving oceanic nitrification.",
+    "evolutionarySignificance": "Nitrosopumilus maritimus (Marine Ammonia Oxidizer) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Nitrosopumilus maritimus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "nanoarchaeum-equitans",
+    "name": "Nanoarchaeum equitans",
+    "scientificName": "Nanoarchaeum equitans",
+    "commonName": "Obligate Symbiont Archaeon",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "archaea",
+    "parentIds": [
+      "dpann"
+    ],
+    "description": "Tiny archaeon (~400 nm) living attached to the surface of Ignicoccus.",
+    "evolutionarySignificance": "Nanoarchaeum equitans (Obligate Symbiont Archaeon) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Nanoarchaeum equitans — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "dictyostelium-discoideum",
+    "name": "Dictyostelium discoideum",
+    "scientificName": "Dictyostelium discoideum",
+    "commonName": "Social Slime Mold",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "amoebozoa"
+    ],
+    "description": "Unicellular amoeba that aggregates into multicellular slugs and fruiting bodies upon starvation.",
+    "evolutionarySignificance": "Dictyostelium discoideum (Social Slime Mold) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Dictyostelium discoideum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "amoeba-proteus",
+    "name": "Amoeba proteus",
+    "scientificName": "Amoeba proteus",
+    "commonName": "Giant Amoeba",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "amoebozoa"
+    ],
+    "description": "Large freshwater amoebozoan moving via dynamic pseudopodia.",
+    "evolutionarySignificance": "Amoeba proteus (Giant Amoeba) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Amoeba proteus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "euglena-gracilis",
+    "name": "Euglena gracilis",
+    "scientificName": "Euglena gracilis",
+    "commonName": "Euglena",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "discoba"
+    ],
+    "description": "Mixotrophic flagellate bearing green chloroplasts acquired via secondary endosymbiosis.",
+    "evolutionarySignificance": "Euglena gracilis (Euglena) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Euglena gracilis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "trypanosoma-brucei",
+    "name": "Trypanosoma brucei",
+    "scientificName": "Trypanosoma brucei",
+    "commonName": "Kinetoplastid Flagellate",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "discoba"
+    ],
+    "description": "Parasitic discoban possessing a specialized mitochondrial DNA network (kinetoplast).",
+    "evolutionarySignificance": "Trypanosoma brucei (Kinetoplastid Flagellate) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Trypanosoma brucei — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "macrocystis-pyrifera",
+    "name": "Macrocystis pyrifera",
+    "scientificName": "Macrocystis pyrifera",
+    "commonName": "Giant Kelp",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "phaeophyceae"
+    ],
+    "description": "Massive multicellular brown alga forming underwater coastal forests.",
+    "evolutionarySignificance": "Macrocystis pyrifera (Giant Kelp) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Macrocystis pyrifera — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "thalassiosira-pseudonana",
+    "name": "Thalassiosira pseudonana",
+    "scientificName": "Thalassiosira pseudonana",
+    "commonName": "Centric Diatom",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "bacillariophyta"
+    ],
+    "description": "Silica-walled marine diatom contributing to global carbon fixation.",
+    "evolutionarySignificance": "Thalassiosira pseudonana (Centric Diatom) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Thalassiosira pseudonana — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "paramecium-caudatum",
+    "name": "Paramecium caudatum",
+    "scientificName": "Paramecium caudatum",
+    "commonName": "Slipper Ciliate",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ciliophora"
+    ],
+    "description": "Freshwater ciliate exhibiting nuclear dimorphism.",
+    "evolutionarySignificance": "Paramecium caudatum (Slipper Ciliate) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Paramecium caudatum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "plasmodium-falciparum",
+    "name": "Plasmodium falciparum",
+    "scientificName": "Plasmodium falciparum",
+    "commonName": "Malaria Parasite",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "apicomplexa"
+    ],
+    "description": "Apicomplexan parasite retaining a non-photosynthetic relict plastid (apicoplast).",
+    "evolutionarySignificance": "Plasmodium falciparum (Malaria Parasite) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Plasmodium falciparum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "symbiodinium-microadriaticum",
+    "name": "Symbiodinium microadriaticum",
+    "scientificName": "Symbiodinium microadriaticum",
+    "commonName": "Coral Zooxanthella",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "dinoflagellata"
+    ],
+    "description": "Photosynthetic dinoflagellate endosymbiont essential to reef-building corals.",
+    "evolutionarySignificance": "Symbiodinium microadriaticum (Coral Zooxanthella) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Symbiodinium microadriaticum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "globigerina-bulloides",
+    "name": "Globigerina bulloides",
+    "scientificName": "Globigerina bulloides",
+    "commonName": "Planktonic Foraminiferan",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "foraminifera"
+    ],
+    "description": "Calcareous-shelled marine rhizarian widely used in paleoclimate records.",
+    "evolutionarySignificance": "Globigerina bulloides (Planktonic Foraminiferan) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Globigerina bulloides — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "porphyra-umbilicalis",
+    "name": "Porphyra umbilicalis",
+    "scientificName": "Porphyra umbilicalis",
+    "commonName": "Laver / Nori Red Alga",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "rhodophyta"
+    ],
+    "description": "Intertidal multicellular red alga lacking flagella.",
+    "evolutionarySignificance": "Porphyra umbilicalis (Laver / Nori Red Alga) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Porphyra umbilicalis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chlamydomonas-reinhardtii",
+    "name": "Chlamydomonas reinhardtii",
+    "scientificName": "Chlamydomonas reinhardtii",
+    "commonName": "Biflagellate Green Alga",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chlorophyta"
+    ],
+    "description": "Model unicellular green alga for photosynthesis and flagellar assembly.",
+    "evolutionarySignificance": "Chlamydomonas reinhardtii (Biflagellate Green Alga) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chlamydomonas reinhardtii — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "volvox-carteri",
+    "name": "Volvox carteri",
+    "scientificName": "Volvox carteri",
+    "commonName": "Colonial Green Alga",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chlorophyta"
+    ],
+    "description": "Spherical multicellular green alga with somatic and germ cell differentiation.",
+    "evolutionarySignificance": "Volvox carteri (Colonial Green Alga) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Volvox carteri — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chara-braunii",
+    "name": "Chara braunii",
+    "scientificName": "Chara braunii",
+    "commonName": "Stonewort",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "charophyta"
+    ],
+    "description": "Complex freshwater charophyte alga illuminating the origin of land-plant traits.",
+    "evolutionarySignificance": "Chara braunii (Stonewort) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chara braunii — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "physcomitrium-patens",
+    "name": "Physcomitrium patens",
+    "scientificName": "Physcomitrium patens",
+    "commonName": "Spreading Earthmoss",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "bryophyta"
+    ],
+    "description": "Model non-vascular moss bridging aquatic algae and vascular land plants.",
+    "evolutionarySignificance": "Physcomitrium patens (Spreading Earthmoss) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Physcomitrium patens — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "marchantia-polymorpha",
+    "name": "Marchantia polymorpha",
+    "scientificName": "Marchantia polymorpha",
+    "commonName": "Common Liverwort",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "marchantiophyta"
+    ],
+    "description": "Thalloid liverwort model for early land-plant hormone signaling.",
+    "evolutionarySignificance": "Marchantia polymorpha (Common Liverwort) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Marchantia polymorpha — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "selaginella-moellendorffii",
+    "name": "Selaginella moellendorffii",
+    "scientificName": "Selaginella moellendorffii",
+    "commonName": "Spikemoss",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "lycopodiopsida"
+    ],
+    "description": "Early-diverging vascular lycophyte with a compact genome.",
+    "evolutionarySignificance": "Selaginella moellendorffii (Spikemoss) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Selaginella moellendorffii — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ceratopteris-richardii",
+    "name": "Ceratopteris richardii",
+    "scientificName": "Ceratopteris richardii",
+    "commonName": "C-Fern",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "polypodiopsida"
+    ],
+    "description": "Rapid-cycling homosporous fern model organism.",
+    "evolutionarySignificance": "Ceratopteris richardii (C-Fern) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ceratopteris richardii — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pinus-taeda",
+    "name": "Pinus taeda",
+    "scientificName": "Pinus taeda",
+    "commonName": "Loblolly Pine",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "pinopsida"
+    ],
+    "description": "Widespread North American conifer with a massive ~22 Gb genome.",
+    "evolutionarySignificance": "Pinus taeda (Loblolly Pine) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pinus taeda — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ginkgo-biloba",
+    "name": "Ginkgo biloba",
+    "scientificName": "Ginkgo biloba",
+    "commonName": "Maidenhair Tree",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ginkgoopsida"
+    ],
+    "description": "Sole surviving species of Ginkgoopsida, retaining motile flagellated sperm.",
+    "evolutionarySignificance": "Ginkgo biloba (Maidenhair Tree) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ginkgo biloba — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "oryza-sativa",
+    "name": "Oryza sativa",
+    "scientificName": "Oryza sativa",
+    "commonName": "Asian Rice",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "monocotyledonae"
+    ],
+    "description": "Staple monocot cereal grass and model crop genome.",
+    "evolutionarySignificance": "Oryza sativa (Asian Rice) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Oryza sativa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "zea-mays",
+    "name": "Zea mays",
+    "scientificName": "Zea mays",
+    "commonName": "Maize / Corn",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "monocotyledonae"
+    ],
+    "description": "C4 photosynthetic monocot grass central to Barbara McClintock’s discovery of transposons.",
+    "evolutionarySignificance": "Zea mays (Maize / Corn) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Zea mays — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "arabidopsis-thaliana",
+    "name": "Arabidopsis thaliana",
+    "scientificName": "Arabidopsis thaliana",
+    "commonName": "Thale Cress",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eudicotyledonae"
+    ],
+    "description": "Premier model organism for flowering-plant genetics and floral development.",
+    "evolutionarySignificance": "Arabidopsis thaliana (Thale Cress) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Arabidopsis thaliana — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "quercus-robur",
+    "name": "Quercus robur",
+    "scientificName": "Quercus robur",
+    "commonName": "English Oak",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "eudicotyledonae"
+    ],
+    "description": "Long-lived temperate broadleaf tree.",
+    "evolutionarySignificance": "Quercus robur (English Oak) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Quercus robur — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "batrachochytrium-dendrobatidis",
+    "name": "Batrachochytrium dendrobatidis",
+    "scientificName": "Batrachochytrium dendrobatidis",
+    "commonName": "Amphibian Chytrid Fungus",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chytridiomycota"
+    ],
+    "description": "Zoosporic chytrid fungus retaining ancestral fungal flagella.",
+    "evolutionarySignificance": "Batrachochytrium dendrobatidis (Amphibian Chytrid Fungus) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Batrachochytrium dendrobatidis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "rhizopus-stolonifer",
+    "name": "Rhizopus stolonifer",
+    "scientificName": "Rhizopus stolonifer",
+    "commonName": "Black Bread Mold",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "mucoromycota"
+    ],
+    "description": "Fast-growing saprotrophic fungus forming zygospores.",
+    "evolutionarySignificance": "Rhizopus stolonifer (Black Bread Mold) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Rhizopus stolonifer — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "saccharomyces-cerevisiae",
+    "name": "Saccharomyces cerevisiae",
+    "scientificName": "Saccharomyces cerevisiae",
+    "commonName": "Baker's Yeast",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "saccharomycotina"
+    ],
+    "description": "First eukaryote with a sequenced genome; model for cell-cycle biology.",
+    "evolutionarySignificance": "Saccharomyces cerevisiae (Baker's Yeast) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Saccharomyces cerevisiae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "neurospora-crassa",
+    "name": "Neurospora crassa",
+    "scientificName": "Neurospora crassa",
+    "commonName": "Red Bread Mold",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "pezizomycotina"
+    ],
+    "description": "Model filamentous ascomycete for Beadle & Tatum’s one-gene-one-enzyme hypothesis.",
+    "evolutionarySignificance": "Neurospora crassa (Red Bread Mold) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Neurospora crassa — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "amanita-muscaria",
+    "name": "Amanita muscaria",
+    "scientificName": "Amanita muscaria",
+    "commonName": "Fly Agaric",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "basidiomycota"
+    ],
+    "description": "Ectomycorrhizal mushroom forming mutualisms with forest trees.",
+    "evolutionarySignificance": "Amanita muscaria (Fly Agaric) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Amanita muscaria — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "monosiga-brevicollis",
+    "name": "Monosiga brevicollis",
+    "scientificName": "Monosiga brevicollis",
+    "commonName": "Unicellular Choanoflagellate",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "choanoflagellata"
+    ],
+    "description": "Closest unicellular sister lineage to animals, encoding cell-adhesion homologs.",
+    "evolutionarySignificance": "Monosiga brevicollis (Unicellular Choanoflagellate) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Monosiga brevicollis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "amphimedon-queenslandica",
+    "name": "Amphimedon queenslandica",
+    "scientificName": "Amphimedon queenslandica",
+    "commonName": "Great Barrier Reef Sponge",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "porifera"
+    ],
+    "description": "Demosponge illuminating the genetic toolkit of early metazoans.",
+    "evolutionarySignificance": "Amphimedon queenslandica (Great Barrier Reef Sponge) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Amphimedon queenslandica — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "mnemiopsis-leidyi",
+    "name": "Mnemiopsis leidyi",
+    "scientificName": "Mnemiopsis leidyi",
+    "commonName": "Sea Walnut Comb Jelly",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ctenophora"
+    ],
+    "description": "Bioluminescent ctenophore key to debates on early animal phylogeny.",
+    "evolutionarySignificance": "Mnemiopsis leidyi (Sea Walnut Comb Jelly) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Mnemiopsis leidyi — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "nematostella-vectensis",
+    "name": "Nematostella vectensis",
+    "scientificName": "Nematostella vectensis",
+    "commonName": "Starlet Sea Anemone",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "anthozoa"
+    ],
+    "description": "Model cnidarian demonstrating bilateral-like Hox/BMP patterning in an anthozoan.",
+    "evolutionarySignificance": "Nematostella vectensis (Starlet Sea Anemone) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Nematostella vectensis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hydra-vulgaris",
+    "name": "Hydra vulgaris",
+    "scientificName": "Hydra vulgaris",
+    "commonName": "Freshwater Hydra",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "medusozoa"
+    ],
+    "description": "Polypoid cnidarian capable of whole-body regeneration.",
+    "evolutionarySignificance": "Hydra vulgaris (Freshwater Hydra) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hydra vulgaris — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "caenorhabditis-elegans",
+    "name": "Caenorhabditis elegans",
+    "scientificName": "Caenorhabditis elegans",
+    "commonName": "Nematode Roundworm",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "nematoda"
+    ],
+    "description": "Model ecdysozoan with an invariant somatic cell lineage (959 cells in hermaphrodites).",
+    "evolutionarySignificance": "Caenorhabditis elegans (Nematode Roundworm) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Caenorhabditis elegans — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "limulus-polyphemus",
+    "name": "Limulus polyphemus",
+    "scientificName": "Limulus polyphemus",
+    "commonName": "Atlantic Horseshoe Crab",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chelicerata"
+    ],
+    "description": "Marine chelicerate with copper-based hemocyanin blood.",
+    "evolutionarySignificance": "Limulus polyphemus (Atlantic Horseshoe Crab) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Limulus polyphemus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "daphnia-pulex",
+    "name": "Daphnia pulex",
+    "scientificName": "Daphnia pulex",
+    "commonName": "Common Water Flea",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "branchiopoda"
+    ],
+    "description": "Freshwater crustacean exhibiting phenotypic plasticity against predators.",
+    "evolutionarySignificance": "Daphnia pulex (Common Water Flea) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Daphnia pulex — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homarus-americanus",
+    "name": "Homarus americanus",
+    "scientificName": "Homarus americanus",
+    "commonName": "American Lobster",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "malacostraca"
+    ],
+    "description": "Decapod crustacean with indeterminate growth.",
+    "evolutionarySignificance": "Homarus americanus (American Lobster) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homarus americanus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "drosophila-melanogaster",
+    "name": "Drosophila melanogaster",
+    "scientificName": "Drosophila melanogaster",
+    "commonName": "Common Fruit Fly",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "insecta"
+    ],
+    "description": "Foundational model organism for genetics and Hox body-plan patterning.",
+    "evolutionarySignificance": "Drosophila melanogaster (Common Fruit Fly) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Drosophila melanogaster — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "apis-mellifera",
+    "name": "Apis mellifera",
+    "scientificName": "Apis mellifera",
+    "commonName": "Western Honey Bee",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "insecta"
+    ],
+    "description": "Eusocial hymenopteran insect with haplodiploid sex determination.",
+    "evolutionarySignificance": "Apis mellifera (Western Honey Bee) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Apis mellifera — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "schmidtea-mediterranea",
+    "name": "Schmidtea mediterranea",
+    "scientificName": "Schmidtea mediterranea",
+    "commonName": "Freshwater Planarian",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "platyhelminthes"
+    ],
+    "description": "Flatworm capable of regenerating an entire body from tiny tissue fragments via neoblasts.",
+    "evolutionarySignificance": "Schmidtea mediterranea (Freshwater Planarian) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Schmidtea mediterranea — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "lumbricus-terrestris",
+    "name": "Lumbricus terrestris",
+    "scientificName": "Lumbricus terrestris",
+    "commonName": "Common Earthworm",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "annelida"
+    ],
+    "description": "Terrestrial oligochaete annelid critical for soil aeration and nutrient cycling.",
+    "evolutionarySignificance": "Lumbricus terrestris (Common Earthworm) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Lumbricus terrestris — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "aplysia-californica",
+    "name": "Aplysia californica",
+    "scientificName": "Aplysia californica",
+    "commonName": "California Sea Hare",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "gastropoda"
+    ],
+    "description": "Marine gastropod foundational to neuroscience of learning and memory.",
+    "evolutionarySignificance": "Aplysia californica (California Sea Hare) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Aplysia californica — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "crassostrea-gigas",
+    "name": "Crassostrea gigas",
+    "scientificName": "Crassostrea gigas",
+    "commonName": "Pacific Oyster",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "bivalvia"
+    ],
+    "description": "Filter-feeding bivalve mollusc.",
+    "evolutionarySignificance": "Crassostrea gigas (Pacific Oyster) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Crassostrea gigas — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "octopus-vulgaris",
+    "name": "Octopus vulgaris",
+    "scientificName": "Octopus vulgaris",
+    "commonName": "Common Octopus",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cephalopoda"
+    ],
+    "description": "Intelligent cephalopod with ~500 million neurons and camera-type eyes.",
+    "evolutionarySignificance": "Octopus vulgaris (Common Octopus) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Octopus vulgaris — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "strongylocentrotus-purpuratus",
+    "name": "Strongylocentrotus purpuratus",
+    "scientificName": "Strongylocentrotus purpuratus",
+    "commonName": "Purple Sea Urchin",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "echinodermata"
+    ],
+    "description": "Model echinoderm for deuterostome gene regulatory networks.",
+    "evolutionarySignificance": "Strongylocentrotus purpuratus (Purple Sea Urchin) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Strongylocentrotus purpuratus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ciona-intestinalis",
+    "name": "Ciona intestinalis",
+    "scientificName": "Ciona intestinalis",
+    "commonName": "Vase Tunicate",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "tunicata"
+    ],
+    "description": "Ascidian whose tadpole larva possesses a chordate notochord and dorsal nerve cord.",
+    "evolutionarySignificance": "Ciona intestinalis (Vase Tunicate) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ciona intestinalis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "branchiostoma-floridae",
+    "name": "Branchiostoma floridae",
+    "scientificName": "Branchiostoma floridae",
+    "commonName": "Florida Lancelet",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cephalochordata"
+    ],
+    "description": "Cephalochordate retaining classic chordate body plan without a cranium or jaws.",
+    "evolutionarySignificance": "Branchiostoma floridae (Florida Lancelet) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Branchiostoma floridae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "petromyzon-marinus",
+    "name": "Petromyzon marinus",
+    "scientificName": "Petromyzon marinus",
+    "commonName": "Sea Lamprey",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cyclostomata"
+    ],
+    "description": "Jawless vertebrate illuminating the evolution of adaptive immunity and neural crest.",
+    "evolutionarySignificance": "Petromyzon marinus (Sea Lamprey) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Petromyzon marinus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "carcharodon-carcharias",
+    "name": "Carcharodon carcharias",
+    "scientificName": "Carcharodon carcharias",
+    "commonName": "Great White Shark",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chondrichthyes"
+    ],
+    "description": "Apex predatory cartilaginous fish with electroreceptive ampullae of Lorenzini.",
+    "evolutionarySignificance": "Carcharodon carcharias (Great White Shark) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Carcharodon carcharias — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "danio-rerio",
+    "name": "Danio rerio",
+    "scientificName": "Danio rerio",
+    "commonName": "Zebrafish",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "actinopterygii"
+    ],
+    "description": "Freshwater ray-finned fish with optically transparent embryos.",
+    "evolutionarySignificance": "Danio rerio (Zebrafish) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Danio rerio — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "latimeria-chalumnae",
+    "name": "Latimeria chalumnae",
+    "scientificName": "Latimeria chalumnae",
+    "commonName": "West Indian Ocean Coelacanth",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "coelacanthiformes"
+    ],
+    "description": "Deep-water lobe-finned fish preserving ancestral sarcopterygian fin bones.",
+    "evolutionarySignificance": "Latimeria chalumnae (West Indian Ocean Coelacanth) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Latimeria chalumnae — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "neoceratodus-forsteri",
+    "name": "Neoceratodus forsteri",
+    "scientificName": "Neoceratodus forsteri",
+    "commonName": "Australian Lungfish",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "dipnoi"
+    ],
+    "description": "Air-breathing lobe-finned fish, closest living fish relative of tetrapods.",
+    "evolutionarySignificance": "Neoceratodus forsteri (Australian Lungfish) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Neoceratodus forsteri — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "xenopus-laevis",
+    "name": "Xenopus laevis",
+    "scientificName": "Xenopus laevis",
+    "commonName": "African Clawed Frog",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "anura"
+    ],
+    "description": "Allotetraploid frog model for embryology and cell-cycle biology.",
+    "evolutionarySignificance": "Xenopus laevis (African Clawed Frog) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Xenopus laevis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ambystoma-mexicanum",
+    "name": "Ambystoma mexicanum",
+    "scientificName": "Ambystoma mexicanum",
+    "commonName": "Axolotl",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "urodela"
+    ],
+    "description": "Neotenic salamander retaining external gills and regenerating limbs, heart, and spinal cord.",
+    "evolutionarySignificance": "Ambystoma mexicanum (Axolotl) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ambystoma mexicanum — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "chelonia-mydas",
+    "name": "Chelonia mydas",
+    "scientificName": "Chelonia mydas",
+    "commonName": "Green Sea Turtle",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "testudines"
+    ],
+    "description": "Marine herbivorous turtle with a rib-derived bony shell.",
+    "evolutionarySignificance": "Chelonia mydas (Green Sea Turtle) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Chelonia mydas — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "anolis-carolinensis",
+    "name": "Anolis carolinensis",
+    "scientificName": "Anolis carolinensis",
+    "commonName": "Green Anole",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "lepidosauria"
+    ],
+    "description": "Arboreal iguanian lizard model for squamate genomics and adaptive radiation.",
+    "evolutionarySignificance": "Anolis carolinensis (Green Anole) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Anolis carolinensis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "alligator-mississippiensis",
+    "name": "Alligator mississippiensis",
+    "scientificName": "Alligator mississippiensis",
+    "commonName": "American Alligator",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "crocodylia"
+    ],
+    "description": "Semi-aquatic archosaur with temperature-dependent sex determination.",
+    "evolutionarySignificance": "Alligator mississippiensis (American Alligator) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Alligator mississippiensis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "gallus-gallus",
+    "name": "Gallus gallus",
+    "scientificName": "Gallus gallus",
+    "commonName": "Red Junglefowl",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "aves"
+    ],
+    "description": "Avian theropod dinosaur and primary wild ancestor of domestic chickens.",
+    "evolutionarySignificance": "Gallus gallus (Red Junglefowl) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Gallus gallus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "corvus-corax",
+    "name": "Corvus corax",
+    "scientificName": "Corvus corax",
+    "commonName": "Common Raven",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "aves"
+    ],
+    "description": "Large-brained passerine bird exhibiting tool use and causal reasoning.",
+    "evolutionarySignificance": "Corvus corax (Common Raven) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Corvus corax — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "ornithorhynchus-anatinus",
+    "name": "Ornithorhynchus anatinus",
+    "scientificName": "Ornithorhynchus anatinus",
+    "commonName": "Platypus",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "monotremata"
+    ],
+    "description": "Semi-aquatic egg-laying mammal with electroreceptive bill and venomous spurs.",
+    "evolutionarySignificance": "Ornithorhynchus anatinus (Platypus) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Ornithorhynchus anatinus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "macropus-rufus",
+    "name": "Macropus rufus",
+    "scientificName": "Macropus rufus",
+    "commonName": "Red Kangaroo",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "marsupialia"
+    ],
+    "description": "Largest living marsupial, specialized for bipedal saltation.",
+    "evolutionarySignificance": "Macropus rufus (Red Kangaroo) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Macropus rufus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "loxodonta-africana",
+    "name": "Loxodonta africana",
+    "scientificName": "Loxodonta africana",
+    "commonName": "African Savanna Elephant",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "afrotheria"
+    ],
+    "description": "Largest terrestrial mammal, with a prehensile trunk and high copy number of TP53 tumor-suppressor genes.",
+    "evolutionarySignificance": "Loxodonta africana (African Savanna Elephant) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Loxodonta africana — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "bradypus-tridactylus",
+    "name": "Bradypus tridactylus",
+    "scientificName": "Bradypus tridactylus",
+    "commonName": "Pale-throated Three-toed Sloth",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "xenarthra"
+    ],
+    "description": "Arboreal folivorous xenarthran with extremely low metabolic rate.",
+    "evolutionarySignificance": "Bradypus tridactylus (Pale-throated Three-toed Sloth) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Bradypus tridactylus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pteropus-vampyrus",
+    "name": "Pteropus vampyrus",
+    "scientificName": "Pteropus vampyrus",
+    "commonName": "Large Flying Fox",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "chiroptera"
+    ],
+    "description": "Old World fruit bat capable of powered mammalian flight.",
+    "evolutionarySignificance": "Pteropus vampyrus (Large Flying Fox) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pteropus vampyrus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "panthera-leo",
+    "name": "Panthera leo",
+    "scientificName": "Panthera leo",
+    "commonName": "Lion",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "carnivora"
+    ],
+    "description": "Social felid carnivoran native to sub-Saharan Africa and Gir Forest, India.",
+    "evolutionarySignificance": "Panthera leo (Lion) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Panthera leo — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "canis-lupus",
+    "name": "Canis lupus",
+    "scientificName": "Canis lupus",
+    "commonName": "Gray Wolf",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "carnivora"
+    ],
+    "description": "Pack-hunting canid and wild ancestor of the domestic dog.",
+    "evolutionarySignificance": "Canis lupus (Gray Wolf) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Canis lupus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "balaenoptera-musculus",
+    "name": "Balaenoptera musculus",
+    "scientificName": "Balaenoptera musculus",
+    "commonName": "Blue Whale",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cetacea"
+    ],
+    "description": "Largest known animal ever to live on Earth, nested within Artiodactyla.",
+    "evolutionarySignificance": "Balaenoptera musculus (Blue Whale) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Balaenoptera musculus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "orcinus-orca",
+    "name": "Orcinus orca",
+    "scientificName": "Orcinus orca",
+    "commonName": "Orca (Killer Whale)",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "cetacea"
+    ],
+    "description": "Apex marine toothed whale with matrilineal cultural dialects.",
+    "evolutionarySignificance": "Orcinus orca (Orca (Killer Whale)) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Orcinus orca — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "mus-musculus",
+    "name": "Mus musculus",
+    "scientificName": "Mus musculus",
+    "commonName": "House Mouse",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "rodentia"
+    ],
+    "description": "Primary mammalian genetic model organism within Euarchontoglires.",
+    "evolutionarySignificance": "Mus musculus (House Mouse) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Mus musculus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "lemur-catta",
+    "name": "Lemur catta",
+    "scientificName": "Lemur catta",
+    "commonName": "Ring-tailed Lemur",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "strepsirrhini"
+    ],
+    "description": "Malagasy strepsirrhine primate living in female-dominant social troops.",
+    "evolutionarySignificance": "Lemur catta (Ring-tailed Lemur) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Lemur catta — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "hylobates-lar",
+    "name": "Hylobates lar",
+    "scientificName": "Hylobates lar",
+    "commonName": "Lar Gibbon",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "hylobatidae"
+    ],
+    "description": "Brachiating lesser ape inhabiting Southeast Asian rainforests.",
+    "evolutionarySignificance": "Hylobates lar (Lar Gibbon) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Hylobates lar — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pongo-pygmaeus",
+    "name": "Pongo pygmaeus",
+    "scientificName": "Pongo pygmaeus",
+    "commonName": "Bornean Orangutan",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "ponginae"
+    ],
+    "description": "Largely arboreal Asian great ape exhibiting tool use and slow life history.",
+    "evolutionarySignificance": "Pongo pygmaeus (Bornean Orangutan) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pongo pygmaeus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "gorilla-gorilla",
+    "name": "Gorilla gorilla",
+    "scientificName": "Gorilla gorilla",
+    "commonName": "Western Gorilla",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "gorillini"
+    ],
+    "description": "Largest living hominid primate, inhabiting central African forests.",
+    "evolutionarySignificance": "Gorilla gorilla (Western Gorilla) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Gorilla gorilla — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pan-troglodytes",
+    "name": "Pan troglodytes",
+    "scientificName": "Pan troglodytes",
+    "commonName": "Chimpanzee",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "pan"
+    ],
+    "description": "African great ape sharing, with bonobos, the closest living relationship to Homo sapiens.",
+    "evolutionarySignificance": "Pan troglodytes (Chimpanzee) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pan troglodytes — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "pan-paniscus",
+    "name": "Pan paniscus",
+    "scientificName": "Pan paniscus",
+    "commonName": "Bonobo",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "pan"
+    ],
+    "description": "Matriarchal African great ape closely sister to chimpanzees.",
+    "evolutionarySignificance": "Pan paniscus (Bonobo) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Pan paniscus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "australopithecus-afarensis",
+    "name": "Australopithecus afarensis",
+    "scientificName": "Australopithecus afarensis",
+    "commonName": "Australopithecus (e.g., \"Lucy\")",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "australopithecus"
+    ],
+    "isExtinct": true,
+    "description": "Extinct habitual bipedal hominin combining human-like pelvic/lower-limb anatomy with ape-like cranial capacity and arboreal traits.",
+    "evolutionarySignificance": "Australopithecus afarensis (Australopithecus (e.g., \"Lucy\")) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Australopithecus afarensis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo-habilis",
+    "name": "Homo habilis",
+    "scientificName": "Homo habilis",
+    "commonName": "Handy Man",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "isExtinct": true,
+    "description": "Early Pleistocene hominin associated with Oldowan stone tools and increased cranial capacity relative to australopithecines.",
+    "evolutionarySignificance": "Homo habilis (Handy Man) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo habilis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo-erectus",
+    "name": "Homo erectus",
+    "scientificName": "Homo erectus",
+    "commonName": "Upright Man",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "isExtinct": true,
+    "description": "Long-lived Pleistocene hominin with modern-like postcranial proportions, Acheulean handaxes, and early dispersal across Africa and Eurasia.",
+    "evolutionarySignificance": "Homo erectus (Upright Man) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo erectus — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo-floresiensis",
+    "name": "Homo floresiensis",
+    "scientificName": "Homo floresiensis",
+    "commonName": "Flores Hominin (\"Hobbit\")",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "isExtinct": true,
+    "description": "Small-bodied (~1 m) insular hominin known from Liang Bua cave on Flores, Indonesia.",
+    "evolutionarySignificance": "Homo floresiensis (Flores Hominin (\"Hobbit\")) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo floresiensis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo-naledi",
+    "name": "Homo naledi",
+    "scientificName": "Homo naledi",
+    "commonName": "Rising Star Hominin",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "isExtinct": true,
+    "description": "Small-brained Pleistocene hominin from the Rising Star cave system in South Africa displaying a mosaic of basal and derived traits.",
+    "evolutionarySignificance": "Homo naledi (Rising Star Hominin) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo naledi — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo-heidelbergensis",
+    "name": "Homo heidelbergensis",
+    "scientificName": "Homo heidelbergensis",
+    "commonName": "Heidelberg Hominin",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "isExtinct": true,
+    "description": "Middle Pleistocene hominin from Africa and Eurasia often discussed as near the common ancestry of Neanderthals and modern humans.",
+    "evolutionarySignificance": "Homo heidelbergensis (Heidelberg Hominin) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo heidelbergensis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo-neanderthalensis",
+    "name": "Homo neanderthalensis",
+    "scientificName": "Homo neanderthalensis",
+    "commonName": "Neanderthal",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "isExtinct": true,
+    "description": "Extinct Eurasian hominin adapted to Pleistocene climates, with large cranial capacity, Mousterian tools, and documented gene flow into non-African Homo sapiens.",
+    "evolutionarySignificance": "Homo neanderthalensis (Neanderthal) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo neanderthalensis — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "denisovans",
+    "name": "Homo sp. (Denisovans)",
+    "scientificName": "Homo sp. (Denisovans)",
+    "commonName": "Denisovan",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "isExtinct": true,
+    "description": "Extinct Asian hominin group identified primarily through ancient DNA from Denisova Cave (Altai) and the Xiahe mandible; sister group to Neanderthals with documented admixture into Oceanian, East Asian, and South Asian populations.",
+    "evolutionarySignificance": "Homo sp. (Denisovans) (Denisovan) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo sp. (Denisovans) — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  },
+  {
+    "id": "homo-sapiens",
+    "name": "Homo sapiens",
+    "scientificName": "Homo sapiens",
+    "commonName": "Human",
+    "rank": "Species",
+    "nodeType": "species",
+    "lineageGroup": "eukarya",
+    "parentIds": [
+      "homo"
+    ],
+    "ancestralNote": "Genomic evidence shows reticulate gene flow (admixture) between early Homo sapiens, Homo neanderthalensis, and Denisovans.",
+    "description": "Only extant species of genus Homo, characterized by habitual bipedalism, 46 chromosomes, and symbolic language.",
+    "evolutionarySignificance": "Homo sapiens (Human) illustrates key evolutionary adaptations within its clade.",
+    "childIds": [],
+    "characteristics": [],
+    "references": [
+      {
+        "title": "Homo sapiens — NCBI Taxonomy & Tree of Life",
+        "source": "NCBI Taxonomy / Open Tree of Life"
+      }
+    ]
+  }
+]
