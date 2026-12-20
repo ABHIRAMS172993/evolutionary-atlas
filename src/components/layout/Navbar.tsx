@@ -1,16 +1,5 @@
 import React from 'react';
-import {
-  BookOpen,
-  Compass,
-  Dna,
-  GitCompare,
-  Home,
-  Info,
-  Menu,
-  Moon,
-  Search,
-  Sun,
-} from 'lucide-react';
+import { Dna, Menu, Moon, Search, Sun } from 'lucide-react';
 import { useTreeStore } from '../../store/treeStore';
 
 export const Navbar: React.FC = () => {
@@ -23,15 +12,55 @@ export const Navbar: React.FC = () => {
   const theme = useTreeStore((s) => s.theme);
   const toggleSidebar = useTreeStore((s) => s.toggleSidebar);
 
+  const navItems: Array<{
+    label: string;
+    isActive: boolean;
+    onClick: () => void;
+  }> = [
+    {
+      label: 'Home',
+      isActive: currentView === 'home' && activeModal === 'none',
+      onClick: () => {
+        setView('home');
+        setActiveModal('none');
+      },
+    },
+    {
+      label: 'Explore',
+      isActive: currentView === 'explore' && activeModal === 'none',
+      onClick: () => {
+        setView('explore');
+        setActiveModal('none');
+      },
+    },
+    {
+      label: 'Compare',
+      isActive: activeModal === 'compare',
+      onClick: () => setActiveModal('compare'),
+    },
+    {
+      label: 'About',
+      isActive: activeModal === 'about',
+      onClick: () => setActiveModal('about'),
+    },
+    {
+      label: 'References',
+      isActive: activeModal === 'references',
+      onClick: () => setActiveModal('references'),
+    },
+  ];
+
   return (
-    <header className="z-30 flex h-14 shrink-0 items-center justify-between border-b border-slate-200/80 bg-white/85 px-4 backdrop-blur-xl dark:border-slate-800/80 dark:bg-[#070b14]/85">
-      <div className="flex items-center gap-3">
+    <header className="sticky top-0 z-50 flex h-16 shrink-0 items-center justify-between border-b border-slate-200/80 bg-white/80 px-4 backdrop-blur-md dark:border-white/10 dark:bg-slate-950/80 sm:px-6">
+      {/* Left: Mobile Sidebar Toggle + Brand Lockup */}
+      <div className="flex items-center gap-2.5">
         {currentView === 'explore' && (
           <button
             type="button"
             onClick={toggleSidebar}
             title="Toggle navigation sidebar"
-            className="flex h-8 w-8 items-center justify-center rounded-lg text-slate-600 transition-colors hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+            aria-label="Toggle navigation sidebar"
+            className="flex h-8 w-8 items-center justify-center rounded-lg text-slate-600 transition-colors hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/10 lg:hidden"
           >
             <Menu className="h-4 w-4" />
           </button>
@@ -45,102 +74,48 @@ export const Navbar: React.FC = () => {
           }}
           className="flex items-center gap-2.5 text-left"
         >
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-500/15 text-amber-600 dark:text-amber-400">
+          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-amber-500/15 text-amber-600 dark:text-amber-400">
             <Dna className="h-4 w-4" />
           </div>
-          <div className="flex flex-col">
-            <span className="text-xs font-bold tracking-[0.16em] text-slate-900 dark:text-slate-100">
-              CLADISTICS EXPLORER
-            </span>
-            <span className="hidden text-[10px] text-slate-500 dark:text-slate-400 sm:block">
-              Interactive Phylogenetic Tree of Life
-            </span>
-          </div>
+          <span className="text-sm font-semibold tracking-tight text-slate-900 dark:text-white">
+            Cladistics Explorer
+          </span>
         </button>
       </div>
 
-      <nav className="hidden items-center gap-1 md:flex">
-        <button
-          type="button"
-          onClick={() => {
-            setView('home');
-            setActiveModal('none');
-          }}
-          className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors ${
-            currentView === 'home' && activeModal === 'none'
-              ? 'bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white'
-              : 'text-slate-600 hover:bg-slate-100/70 dark:text-slate-300 dark:hover:bg-slate-800/70'
-          }`}
-        >
-          <Home className="h-3.5 w-3.5" />
-          Home
-        </button>
-
-        <button
-          type="button"
-          onClick={() => {
-            setView('explore');
-            setActiveModal('none');
-          }}
-          className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors ${
-            currentView === 'explore' && activeModal === 'none'
-              ? 'bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white'
-              : 'text-slate-600 hover:bg-slate-100/70 dark:text-slate-300 dark:hover:bg-slate-800/70'
-          }`}
-        >
-          <Compass className="h-3.5 w-3.5" />
-          Explore
-        </button>
-
-        <button
-          type="button"
-          onClick={() => setActiveModal('compare')}
-          className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors ${
-            activeModal === 'compare'
-              ? 'bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white'
-              : 'text-slate-600 hover:bg-slate-100/70 dark:text-slate-300 dark:hover:bg-slate-800/70'
-          }`}
-        >
-          <GitCompare className="h-3.5 w-3.5" />
-          Compare
-        </button>
-
-        <button
-          type="button"
-          onClick={() => setActiveModal('about')}
-          className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors ${
-            activeModal === 'about'
-              ? 'bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white'
-              : 'text-slate-600 hover:bg-slate-100/70 dark:text-slate-300 dark:hover:bg-slate-800/70'
-          }`}
-        >
-          <Info className="h-3.5 w-3.5" />
-          About
-        </button>
-
-        <button
-          type="button"
-          onClick={() => setActiveModal('references')}
-          className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors ${
-            activeModal === 'references'
-              ? 'bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white'
-              : 'text-slate-600 hover:bg-slate-100/70 dark:text-slate-300 dark:hover:bg-slate-800/70'
-          }`}
-        >
-          <BookOpen className="h-3.5 w-3.5" />
-          References
-        </button>
+      {/* Center: Text-Only Navigation Pills */}
+      <nav
+        aria-label="Primary navigation"
+        className="hidden items-center gap-1 rounded-full bg-slate-100/80 p-1 dark:bg-white/[0.04] md:flex"
+      >
+        {navItems.map((item) => (
+          <button
+            key={item.label}
+            type="button"
+            onClick={item.onClick}
+            className={`rounded-full px-3.5 py-1 text-xs transition-all ${
+              item.isActive
+                ? 'bg-white font-medium text-slate-900 shadow-sm ring-1 ring-slate-900/5 dark:bg-white/10 dark:text-white dark:ring-white/10'
+                : 'font-normal text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
+            }`}
+          >
+            {item.label}
+          </button>
+        ))}
       </nav>
 
-      <div className="flex items-center gap-2">
+      {/* Right: Command-Palette Search + Theme Toggle */}
+      <div className="flex items-center gap-2.5">
         <button
           type="button"
           onClick={() => setSearchOpen(true)}
-          className="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs text-slate-600 transition-colors hover:border-slate-300 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-slate-700"
+          className="flex h-9 items-center justify-between gap-2 rounded-lg border border-slate-200/80 bg-slate-50 px-3 text-sm text-slate-500 transition-colors hover:bg-slate-100/80 hover:text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-400 dark:hover:bg-white/10 dark:hover:text-slate-200 sm:w-56"
         >
-          <Search className="h-3.5 w-3.5" />
-          <span className="hidden sm:inline">Search</span>
-          <kbd className="hidden rounded border border-slate-300 px-1 text-[10px] font-medium text-slate-400 dark:border-slate-700 lg:inline">
+          <span className="flex items-center gap-2">
+            <Search className="h-4 w-4 text-slate-400" />
+            <span className="hidden sm:inline">Search species...</span>
+          </span>
+          <kbd className="hidden rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[11px] font-medium leading-none text-slate-400 dark:border-white/15 dark:bg-slate-900 sm:inline">
             Ctrl K
           </kbd>
         </button>
@@ -149,7 +124,8 @@ export const Navbar: React.FC = () => {
           type="button"
           onClick={toggleTheme}
           title={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
-          className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 text-slate-600 transition-colors hover:bg-slate-100 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+          aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+          className="rounded-lg p-2 text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/10 dark:hover:text-white"
         >
           {theme === 'dark' ? (
             <Sun className="h-4 w-4" />

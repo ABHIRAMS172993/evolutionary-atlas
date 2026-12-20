@@ -108,7 +108,7 @@ export interface TranslatedOrganismContent {
 
 const translationCache = new Map<string, TranslatedOrganismContent>();
 
-async function translateText(
+export async function translateTextRaw(
   text: string,
   targetLang: Exclude<SupportedLanguage, 'en'>,
   signal?: AbortSignal
@@ -158,15 +158,15 @@ export async function translateOrganism(
     ...characteristics
   ] = await Promise.all([
     organism.commonName
-      ? translateText(organism.commonName, lang, signal)
+      ? translateTextRaw(organism.commonName, lang, signal)
       : Promise.resolve(undefined),
-    translateText(organism.rank, lang, signal),
-    translateText(organism.description, lang, signal),
-    translateText(organism.evolutionarySignificance, lang, signal),
+    translateTextRaw(organism.rank, lang, signal),
+    translateTextRaw(organism.description, lang, signal),
+    translateTextRaw(organism.evolutionarySignificance, lang, signal),
     organism.ancestralNote
-      ? translateText(organism.ancestralNote, lang, signal)
+      ? translateTextRaw(organism.ancestralNote, lang, signal)
       : Promise.resolve(undefined),
-    ...organism.characteristics.map((c) => translateText(c, lang, signal)),
+    ...organism.characteristics.map((c) => translateTextRaw(c, lang, signal)),
   ]);
 
   const result: TranslatedOrganismContent = {

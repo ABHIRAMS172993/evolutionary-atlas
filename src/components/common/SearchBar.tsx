@@ -126,7 +126,7 @@ export const SearchBar: React.FC = () => {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search local 262 taxa or any organism worldwide via GBIF (e.g. Panthera tigris, Sequoia)..."
+            placeholder="Search any species, clade, or common name..."
             className="w-full bg-transparent text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none dark:text-slate-100"
           />
           {query && (

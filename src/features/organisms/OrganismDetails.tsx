@@ -233,6 +233,18 @@ export const OrganismDetails: React.FC = () => {
             </button>
           </div>
 
+          <a
+            href={`/organism/${encodeURIComponent(
+              organism.isLiveApiNode ? organism.scientificName : organism.id
+            )}${language !== 'en' ? `?lang=${language}` : ''}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex w-full items-center justify-center gap-2 rounded-xl border border-sky-500/35 bg-sky-500/10 px-3 py-2 text-xs font-semibold text-sky-700 transition-colors hover:bg-sky-500/20 dark:text-sky-300"
+          >
+            <span>Learn More</span>
+            <ExternalLink className="h-3.5 w-3.5" />
+          </a>
+
           {organism.nodeType !== 'species' && organism.id !== 'luca' && (
             <div>
               <button
