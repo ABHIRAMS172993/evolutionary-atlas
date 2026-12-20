@@ -41,6 +41,15 @@ function formatRank(rank?: string): string {
   return rank.charAt(0).toUpperCase() + rank.slice(1).toLowerCase();
 }
 
+function formatVernacularName(name?: string): string | undefined {
+  if (!name) return undefined;
+  return name
+    .trim()
+    .split(/\s+/)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ');
+}
+
 function inferNodeType(rank?: string): NodeCategory {
   const r = (rank ?? '').toUpperCase();
   if (r === 'SPECIES' || r === 'SUBSPECIES') return 'species';
@@ -234,21 +243,15 @@ export async function attachLiveTaxonToTree(
         id: nodeId,
         name,
         scientificName: name,
-        commonName: item.vernacularName,
+        commonName: formatVernacularName(item.vernacularName),
         rank: rankLabel,
         nodeType,
         lineageGroup,
-        description: `${name} (${rankLabel}) fetched live from the GBIF Backbone Taxonomy.`,
+        description: '',
         parentIds: [currentParentId],
         childIds: [],
-        evolutionarySignificance: `Live-fetched taxon positioned under ${
-          organismService.getNodeById(currentParentId)?.name ?? currentParentId
-        } via GBIF classification.`,
-        characteristics: [
-          `GBIF Taxon Key: ${item.key}`,
-          `Taxonomic Rank: ${rankLabel}`,
-          ...(item.vernacularName ? [`Vernacular Name: ${item.vernacularName}`] : []),
-        ],
+        evolutionarySignificance: '',
+        characteristics: [],
         references: refs,
         isExtinct: Boolean(item.extinct),
         isLiveApiNode: true,
@@ -310,20 +313,15 @@ export async function fetchLiveChildren(
       id: nodeId,
       name,
       scientificName: name,
-      commonName: child.vernacularName,
+      commonName: formatVernacularName(child.vernacularName),
       rank: formatRank(child.rank),
       nodeType: inferNodeType(child.rank),
       lineageGroup: parent.lineageGroup,
-      description: `${name} (${formatRank(
-        child.rank
-      )}) fetched live from GBIF as a descendant of ${parent.name}.`,
+      description: '',
       parentIds: [parentId],
       childIds: [],
-      evolutionarySignificance: `Live-fetched descendant within ${parent.name}.`,
-      characteristics: [
-        `GBIF Taxon Key: ${child.key}`,
-        `Taxonomic Rank: ${formatRank(child.rank)}`,
-      ],
+      evolutionarySignificance: '',
+      characteristics: [],
       references: [
         {
           title: `${name} — GBIF Backbone Taxonomy`,

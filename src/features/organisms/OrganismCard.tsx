@@ -49,6 +49,11 @@ export const OrganismCard: React.FC<OrganismCardProps> = ({
                 Extinct
               </span>
             )}
+            {organism.gbifKey && (
+              <span className="rounded bg-slate-200/80 px-1.5 py-0.5 font-mono text-[10px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
+                GBIF #{organism.gbifKey}
+              </span>
+            )}
             {organism.isSimplifiedBranch && (
               <span className="rounded bg-slate-200/80 px-1.5 py-0.5 text-[10px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
                 Simplified Branch

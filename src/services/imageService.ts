@@ -5,9 +5,11 @@ export interface OrganismImageResult {
   originalUrl: string;
   pageUrl: string;
   sourceLabel: string;
+  extract?: string;
 }
 
 const imageCache = new Map<string, OrganismImageResult | null>();
+const summaryCache = new Map<string, string | null>();
 
 const SPECIAL_TITLES: Record<string, string> = {
   luca: 'Last universal common ancestor',
@@ -65,10 +67,15 @@ export async function fetchOrganismImage(
     }
 
     const data = (await res.json()) as {
+      extract?: string;
       thumbnail?: { source?: string };
       originalimage?: { source?: string };
       content_urls?: { desktop?: { page?: string } };
     };
+
+    if (data.extract) {
+      summaryCache.set(organism.id, data.extract);
+    }
 
     const thumb = data.thumbnail?.source;
     const orig = data.originalimage?.source ?? thumb;
@@ -84,10 +91,37 @@ export async function fetchOrganismImage(
         data.content_urls?.desktop?.page ??
         `https://en.wikipedia.org/wiki/${encodeURIComponent(title)}`,
       sourceLabel: 'Wikimedia Commons / Wikipedia',
+      extract: data.extract,
     };
 
     imageCache.set(organism.id, result);
     return result;
+  } catch {
+    return null;
+  }
+}
+
+export async function fetchWikipediaSummary(
+  organism: EvolutionaryNodeData,
+  signal?: AbortSignal
+): Promise<string | null> {
+  if (summaryCache.has(organism.id)) {
+    return summaryCache.get(organism.id) ?? null;
+  }
+
+  const title = getWikiTitle(organism);
+  const url = `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`;
+
+  try {
+    const res = await fetch(url, { signal });
+    if (!res.ok) {
+      summaryCache.set(organism.id, null);
+      return null;
+    }
+    const data = (await res.json()) as { extract?: string };
+    const extract = data.extract?.trim() || null;
+    summaryCache.set(organism.id, extract);
+    return extract;
   } catch {
     return null;
   }

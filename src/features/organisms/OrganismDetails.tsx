@@ -14,6 +14,7 @@ import {
   X,
 } from 'lucide-react';
 import { Breadcrumbs } from '../../components/common/Breadcrumbs';
+import { fetchWikipediaSummary } from '../../services/imageService';
 import { fetchLiveChildren } from '../../services/liveTaxonomyService';
 import { organismService } from '../../services/organismService';
 import { taxonomyService } from '../../services/taxonomyService';
@@ -40,6 +41,10 @@ export const OrganismDetails: React.FC = () => {
 
   const [loadingLiveChildren, setLoadingLiveChildren] = useState(false);
   const [liveStatusMsg, setLiveStatusMsg] = useState<string | null>(null);
+  const [wikiSummary, setWikiSummary] = useState<{
+    organismId: string;
+    extract: string | null;
+  } | null>(null);
   const [language, setLanguage] = useState<SupportedLanguage>('en');
   const [translationState, setTranslationState] = useState<{
     key: string;
@@ -51,7 +56,28 @@ export const OrganismDetails: React.FC = () => {
     ? organismService.getNodeById(selectedNodeId)
     : undefined;
 
-  const activeKey = organism ? `${organism.id}:${language}` : '';
+  const needsWikiSummary = Boolean(organism && !organism.description.trim());
+  const wikiLoading =
+    needsWikiSummary && wikiSummary?.organismId !== organism?.id;
+  const resolvedDescription =
+    organism?.description.trim() ||
+    (wikiSummary?.organismId === organism?.id ? wikiSummary?.extract : null) ||
+    '';
+
+  useEffect(() => {
+    if (!organism || organism.description.trim()) return;
+    const controller = new AbortController();
+
+    fetchWikipediaSummary(organism, controller.signal).then((extract) => {
+      if (!controller.signal.aborted) {
+        setWikiSummary({ organismId: organism.id, extract });
+      }
+    });
+
+    return () => controller.abort();
+  }, [organism]);
+
+  const activeKey = organism ? `${organism.id}:${language}:${resolvedDescription.length}` : '';
   const isTranslating =
     Boolean(organism) &&
     language !== 'en' &&
@@ -60,9 +86,13 @@ export const OrganismDetails: React.FC = () => {
   useEffect(() => {
     if (!organism || language === 'en') return;
     const controller = new AbortController();
-    const key = `${organism.id}:${language}`;
+    const key = `${organism.id}:${language}:${resolvedDescription.length}`;
 
-    translateOrganism(organism, language, controller.signal)
+    translateOrganism(
+      { ...organism, description: resolvedDescription },
+      language,
+      controller.signal
+    )
       .then((content) => {
         if (!controller.signal.aborted) {
           setTranslationState({ key, content, error: false });
@@ -75,7 +105,7 @@ export const OrganismDetails: React.FC = () => {
       });
 
     return () => controller.abort();
-  }, [organism, language]);
+  }, [organism, language, resolvedDescription]);
 
   if (!organism) return null;
 
@@ -99,7 +129,10 @@ export const OrganismDetails: React.FC = () => {
         characteristics: translated.characteristics,
         ancestralNote: translated.ancestralNote ?? organism.ancestralNote,
       }
-    : organism;
+    : {
+        ...organism,
+        description: resolvedDescription,
+      };
 
   const parents = organismService.getParents(organism.id);
   const children = organismService.getChildren(organism.id);
@@ -255,24 +288,36 @@ export const OrganismDetails: React.FC = () => {
           )}
 
           {/* Description */}
-          <section>
-            <h3 className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-              {labels.overview}
-            </h3>
-            <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-              {displayOrganism.description}
-            </p>
-          </section>
+          {(wikiLoading || displayOrganism.description.trim().length > 0) && (
+            <section>
+              <h3 className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                {labels.overview}
+              </h3>
+              {wikiLoading ? (
+                <div className="space-y-2">
+                  <div className="h-3.5 w-full animate-pulse rounded bg-slate-200 dark:bg-slate-800" />
+                  <div className="h-3.5 w-5/6 animate-pulse rounded bg-slate-200 dark:bg-slate-800" />
+                  <div className="h-3.5 w-2/3 animate-pulse rounded bg-slate-200 dark:bg-slate-800" />
+                </div>
+              ) : (
+                <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                  {displayOrganism.description}
+                </p>
+              )}
+            </section>
+          )}
 
           {/* Evolutionary Significance */}
-          <section>
-            <h3 className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-              {labels.significance}
-            </h3>
-            <p className="rounded-xl border border-slate-200/80 bg-slate-50/70 p-3 text-xs leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300">
-              {displayOrganism.evolutionarySignificance}
-            </p>
-          </section>
+          {displayOrganism.evolutionarySignificance.trim().length > 0 && (
+            <section>
+              <h3 className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                {labels.significance}
+              </h3>
+              <p className="rounded-xl border border-slate-200/80 bg-slate-50/70 p-3 text-xs leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300">
+                {displayOrganism.evolutionarySignificance}
+              </p>
+            </section>
+          )}
 
           {/* Known Characteristics */}
           {displayOrganism.characteristics.length > 0 && (
@@ -416,7 +461,14 @@ export const OrganismDetails: React.FC = () => {
                         rel="noreferrer"
                         className="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-sky-600 hover:underline dark:text-sky-400"
                       >
-                        View publication <ExternalLink className="h-2.5 w-2.5" />
+                        {ref.url.includes('gbif.org')
+                          ? 'Open in GBIF'
+                          : ref.url.includes('opentreeoflife.org')
+                            ? 'Open in Open Tree of Life'
+                            : ref.year
+                              ? 'View publication'
+                              : 'View record'}{' '}
+                        <ExternalLink className="h-2.5 w-2.5" />
                       </a>
                     )}
                   </div>
