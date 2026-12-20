@@ -14,6 +14,9 @@ export const SearchBar: React.FC = () => {
   const isSearchOpen = useTreeStore((s) => s.isSearchOpen);
   const setSearchOpen = useTreeStore((s) => s.setSearchOpen);
   const enterTreeAt = useTreeStore((s) => s.enterTreeAt);
+  const traceAncestryFor = useTreeStore((s) => s.traceAncestryFor);
+  const expandNode = useTreeStore((s) => s.expandNode);
+  const setView = useTreeStore((s) => s.setView);
   const bumpDataVersion = useTreeStore((s) => s.bumpDataVersion);
 
   const [query, setQuery] = useState('');
@@ -86,7 +89,10 @@ export const SearchBar: React.FC = () => {
   if (!isSearchOpen) return null;
 
   const handleSelectLocal = (nodeId: string) => {
-    enterTreeAt(nodeId);
+    void enterTreeAt;
+    setView('explore');
+    traceAncestryFor(nodeId);
+    expandNode(nodeId);
     setSearchOpen(false);
   };
 
@@ -95,7 +101,9 @@ export const SearchBar: React.FC = () => {
     try {
       const nodeId = await attachLiveTaxonToTree(item);
       bumpDataVersion();
-      enterTreeAt(nodeId);
+      setView('explore');
+      traceAncestryFor(nodeId);
+      expandNode(nodeId);
       setSearchOpen(false);
     } finally {
       setAttachingKey(null);

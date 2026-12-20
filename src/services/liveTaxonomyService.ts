@@ -159,8 +159,30 @@ export async function attachLiveTaxonToTree(
     ? ((await parentsRes.json()) as GbifSpeciesRecord[])
     : [];
 
-  // Parents come root -> immediate parent in GBIF
-  const chain: GbifSpeciesRecord[] = [...parents, detail];
+  const chain: GbifSpeciesRecord[] =
+    parents.length > 0
+      ? [...parents, detail]
+      : [
+          ...(suggestion.kingdom
+            ? [{ key: -1, scientificName: suggestion.kingdom, canonicalName: suggestion.kingdom, rank: 'KINGDOM' }]
+            : []),
+          ...(suggestion.phylum
+            ? [{ key: -2, scientificName: suggestion.phylum, canonicalName: suggestion.phylum, rank: 'PHYLUM' }]
+            : []),
+          ...(suggestion.class
+            ? [{ key: -3, scientificName: suggestion.class, canonicalName: suggestion.class, rank: 'CLASS' }]
+            : []),
+          ...(suggestion.order
+            ? [{ key: -4, scientificName: suggestion.order, canonicalName: suggestion.order, rank: 'ORDER' }]
+            : []),
+          ...(suggestion.family
+            ? [{ key: -5, scientificName: suggestion.family, canonicalName: suggestion.family, rank: 'FAMILY' }]
+            : []),
+          ...(suggestion.genus && suggestion.canonicalName !== suggestion.genus
+            ? [{ key: -6, scientificName: suggestion.genus, canonicalName: suggestion.genus, rank: 'GENUS' }]
+            : []),
+          detail,
+        ];
   const lineageGroup = inferLineageGroup(detail);
 
   // Find deepest ancestor already present in our local tree
@@ -235,6 +257,12 @@ export async function attachLiveTaxonToTree(
     }
 
     currentParentId = nodeId;
+  }
+
+  // If the target taxon is a higher rank (e.g. Genus, Family, Order), also load its immediate descendants so its branch is built!
+  const targetNode = organismService.getNodeById(currentParentId);
+  if (targetNode && targetNode.nodeType !== 'species') {
+    await fetchLiveChildren(currentParentId, 12);
   }
 
   return currentParentId;
