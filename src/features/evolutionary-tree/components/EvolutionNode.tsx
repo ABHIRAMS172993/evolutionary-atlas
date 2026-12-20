@@ -126,6 +126,14 @@ const EvolutionNodeComponent: React.FC<NodeProps<EvolutionFlowNode>> = ({
                     Extinct
                   </span>
                 )}
+                {organism.isLiveApiNode && (
+                  <span
+                    title="Fetched live from GBIF Backbone Taxonomy"
+                    className="rounded bg-emerald-500/15 px-1.5 py-0.2 text-[9px] font-semibold text-emerald-600 dark:text-emerald-400"
+                  >
+                    Live
+                  </span>
+                )}
                 {organism.isSimplifiedBranch && (
                   <span className="rounded bg-slate-100 px-1 py-0.2 text-[9px] font-medium text-slate-500 dark:bg-white/10 dark:text-slate-400">
                     Simplified

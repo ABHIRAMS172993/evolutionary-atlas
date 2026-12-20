@@ -34,6 +34,8 @@ export interface EvolutionaryNodeData {
   references: ScientificReference[];
   isSimplifiedBranch?: boolean;
   isExtinct?: boolean;
+  isLiveApiNode?: boolean;
+  gbifKey?: number;
   ancestralNote?: string;
 }
 

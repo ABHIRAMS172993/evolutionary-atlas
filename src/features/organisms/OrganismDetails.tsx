@@ -6,12 +6,15 @@ import {
   ExternalLink,
   GitBranch,
   GitCompare,
+  Globe,
   Languages,
+  Loader2,
   Network,
   Route,
   X,
 } from 'lucide-react';
 import { Breadcrumbs } from '../../components/common/Breadcrumbs';
+import { fetchLiveChildren } from '../../services/liveTaxonomyService';
 import { organismService } from '../../services/organismService';
 import { taxonomyService } from '../../services/taxonomyService';
 import {
@@ -32,7 +35,11 @@ export const OrganismDetails: React.FC = () => {
   const expandPathToNode = useTreeStore((s) => s.expandPathToNode);
   const traceAncestryFor = useTreeStore((s) => s.traceAncestryFor);
   const openCompareWith = useTreeStore((s) => s.openCompareWith);
+  const expandNode = useTreeStore((s) => s.expandNode);
+  const bumpDataVersion = useTreeStore((s) => s.bumpDataVersion);
 
+  const [loadingLiveChildren, setLoadingLiveChildren] = useState(false);
+  const [liveStatusMsg, setLiveStatusMsg] = useState<string | null>(null);
   const [language, setLanguage] = useState<SupportedLanguage>('en');
   const [translationState, setTranslationState] = useState<{
     key: string;
@@ -192,6 +199,50 @@ export const OrganismDetails: React.FC = () => {
               {labels.compare}
             </button>
           </div>
+
+          {organism.nodeType !== 'species' && organism.id !== 'luca' && (
+            <div>
+              <button
+                type="button"
+                disabled={loadingLiveChildren}
+                onClick={async () => {
+                  setLoadingLiveChildren(true);
+                  setLiveStatusMsg(null);
+                  try {
+                    const count = await fetchLiveChildren(organism.id, 15);
+                    bumpDataVersion();
+                    expandNode(organism.id);
+                    setLiveStatusMsg(
+                      count > 0
+                        ? `Loaded ${count} live descendants from GBIF`
+                        : 'No additional live descendants found'
+                    );
+                  } catch {
+                    setLiveStatusMsg('Unable to reach GBIF API');
+                  } finally {
+                    setLoadingLiveChildren(false);
+                  }
+                }}
+                className="flex w-full items-center justify-center gap-2 rounded-xl border border-emerald-500/35 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-700 transition-colors hover:bg-emerald-500/20 disabled:opacity-60 dark:text-emerald-300"
+              >
+                {loadingLiveChildren ? (
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                ) : (
+                  <Globe className="h-3.5 w-3.5" />
+                )}
+                <span>
+                  {loadingLiveChildren
+                    ? 'Fetching from GBIF...'
+                    : 'Load Live Descendants (GBIF)'}
+                </span>
+              </button>
+              {liveStatusMsg && (
+                <p className="mt-1 text-center text-[11px] text-slate-500 dark:text-slate-400">
+                  {liveStatusMsg}
+                </p>
+              )}
+            </div>
+          )}
 
           <OrganismImage organism={organism} />
 

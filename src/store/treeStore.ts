@@ -9,6 +9,7 @@ export type ThemeMode = 'light' | 'dark';
 
 interface TreeState {
   currentView: AppView;
+  dataVersion: number;
   expandedIds: Set<string>;
   selectedNodeId: string | null;
   tracedPathIds: Set<string>;
@@ -42,6 +43,7 @@ interface TreeState {
   setActiveModal: (modal: ActiveModal) => void;
   setView: (view: AppView) => void;
   enterTreeAt: (nodeId?: string) => void;
+  bumpDataVersion: () => void;
   toggleTheme: () => void;
   setLayoutDirection: (dir: LayoutDirection) => void;
 }
@@ -58,6 +60,7 @@ function collectDescendantIds(nodeId: string, acc: Set<string>): void {
 
 export const useTreeStore = create<TreeState>((set, get) => ({
   currentView: 'home',
+  dataVersion: 0,
   expandedIds: new Set<string>(),
   selectedNodeId: null,
   tracedPathIds: new Set<string>(),
@@ -226,6 +229,7 @@ export const useTreeStore = create<TreeState>((set, get) => ({
     }
     set({ currentView: 'explore', activeModal: 'none' });
   },
+  bumpDataVersion: () => set((s) => ({ dataVersion: s.dataVersion + 1 })),
   toggleTheme: () => set((s) => ({ theme: s.theme === 'dark' ? 'light' : 'dark' })),
   setLayoutDirection: (dir) => set({ layoutDirection: dir }),
 }));

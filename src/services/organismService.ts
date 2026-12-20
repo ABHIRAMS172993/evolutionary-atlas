@@ -34,6 +34,32 @@ export const organismService = {
     return nodeMap.get(id);
   },
 
+  findNodeByName(name: string): EvolutionaryNodeData | undefined {
+    const lower = name.trim().toLowerCase();
+    for (const node of nodeMap.values()) {
+      if (
+        node.name.toLowerCase() === lower ||
+        node.scientificName.toLowerCase() === lower
+      ) {
+        return node;
+      }
+    }
+    return undefined;
+  },
+
+  registerDynamicNode(node: EvolutionaryNodeData): void {
+    if (!nodeMap.has(node.id)) {
+      nodeMap.set(node.id, node);
+      allNodesList.push(node);
+    }
+    for (const parentId of node.parentIds) {
+      const parent = nodeMap.get(parentId);
+      if (parent && !parent.childIds.includes(node.id)) {
+        parent.childIds.push(node.id);
+      }
+    }
+  },
+
   getChildren(id: string): EvolutionaryNodeData[] {
     const node = nodeMap.get(id);
     if (!node) return [];

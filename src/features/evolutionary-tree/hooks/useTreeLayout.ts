@@ -8,13 +8,15 @@ export function useTreeLayout() {
   const selectedNodeId = useTreeStore((s) => s.selectedNodeId);
   const tracedPathIds = useTreeStore((s) => s.tracedPathIds);
   const layoutDirection = useTreeStore((s) => s.layoutDirection);
+  const dataVersion = useTreeStore((s) => s.dataVersion);
 
   return useMemo(() => {
+    void dataVersion;
     const { nodes, edges } = buildVisibleTree({
       expandedIds,
       selectedNodeId,
       tracedPathIds,
     });
     return calculateLayout(nodes, edges, layoutDirection);
-  }, [expandedIds, selectedNodeId, tracedPathIds, layoutDirection]);
+  }, [expandedIds, selectedNodeId, tracedPathIds, layoutDirection, dataVersion]);
 }
